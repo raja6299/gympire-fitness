@@ -1,0 +1,1784 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GYMPIRE FITNESS | Bettiah's Ultimate Fitness Destination</title>
+  
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="Join GYMPIRE FITNESS, Bettiah's premium gym. Experience Champaran's biggest & most advanced fitness center with imported equipment, CrossFit, expert trainers, weight loss & muscle gain programs. Book a free consultation today.">
+  <meta name="keywords" content="Best Gym In Bettiah, Gym In Bettiah, Gympire Fitness Bettiah, Fitness Center Bettiah, CrossFit Bettiah, Personal Trainer Bettiah, Weight Loss Gym Bettiah, Muscle Building Gym Bettiah, Aditya Vision Bettiah Gym, Raja Babu Gym Bettiah">
+  <meta name="author" content="GYMPIRE FITNESS">
+  <meta name="robots" content="index, follow">
+  
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="GYMPIRE FITNESS - The Best Gym Of Bettiah">
+  <meta property="og:description" content="Champaran's Biggest & Most Advanced Gym. Experience premium imported equipment, CrossFit, and expert personal trainers.">
+  <meta property="og:image" content="assets/gym-1.jpg">
+  <meta property="og:url" content="https://gympirefitnessbettiah.com">
+  
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="GYMPIRE FITNESS - The Best Gym Of Bettiah">
+  <meta name="twitter:description" content="Bettiah's Ultimate Fitness Destination with imported premium machines, expert trainers, and certified transformation coaching.">
+  <meta name="twitter:image" content="assets/gym-1.jpg">
+
+  <!-- Schema Markup (JSON-LD LocalBusiness) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ExerciseGym",
+    "name": "GYMPIRE FITNESS - The Best Gym Of Bettiah",
+    "image": [
+      "assets/gym-1.jpg",
+      "assets/gym-2.jpg",
+      "assets/gym-3.jpg",
+      "assets/gym-4.jpg"
+    ],
+    "description": "Bettiah's biggest and most advanced fitness club featuring imported equipment, certified trainers, functional training, and transformation programs.",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "3rd Floor, Supriya Road, Above Aditya Vision, Kamalnath Nagar",
+      "addressLocality": "Bettiah",
+      "addressRegion": "Bihar",
+      "postalCode": "845438",
+      "addressCountry": "IN"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": "26.800994",
+      "longitude": "84.498877"
+    },
+    "url": "https://gympirefitnessbettiah.com",
+    "telephone": "+919123456789",
+    "priceRange": "$$",
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday",
+          "Saturday"
+        ],
+        "opens": "05:00",
+        "closes": "22:00"
+      },
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": "Sunday",
+        "opens": "06:00",
+        "closes": "12:00"
+      }
+    ],
+    "sameAs": [
+      "https://www.instagram.com/gympire.fitness_bth/"
+    ],
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "5.0",
+      "reviewCount": "44"
+    }
+  }
+  </script>
+
+  <!-- Tailwind CSS Play CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: 'var(--primary)',
+            'primary-hover': 'var(--primary-hover)',
+            secondary: 'var(--secondary)',
+            'secondary-hover': 'var(--secondary-hover)',
+            accent: 'var(--accent)',
+            darkBg: 'var(--dark-bg)',
+            darkCard: 'var(--card-bg)'
+          },
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            heading: ['Outfit', 'sans-serif']
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-darkBg text-white antialiased">
+
+  <!-- Scroll Progress Indicator -->
+  <div id="scroll-progress"></div>
+
+  <!-- Modern Page Preloader -->
+  <div id="loader-wrapper" class="loader-wrapper">
+    <div class="flex flex-col items-center">
+      <div class="loader mb-6"></div>
+      <p class="font-heading text-2xl tracking-widest text-primary uppercase font-black animate-pulse glow-text-gold">Gympire Fitness</p>
+      <p class="text-xs text-neutral-400 mt-2 tracking-widest uppercase font-semibold">Bettiah's Ultimate Destination</p>
+    </div>
+  </div>
+
+  <!-- Background Decorative Radial Glows -->
+  <div class="radial-glow top-20 left-10"></div>
+  <div class="radial-glow-blue top-[1200px] right-10"></div>
+  <div class="radial-glow top-[2800px] left-10"></div>
+  <div class="radial-glow-blue top-[4200px] right-20"></div>
+
+  <!-- Sticky Header & Navbar -->
+  <header id="navbar" class="fixed top-0 left-0 w-full z-50 transition-all duration-300 bg-transparent py-4 border-b border-white/5">
+    <div class="container mx-auto px-4 lg:px-8 flex justify-between items-center">
+      <!-- Logo & Gym Name -->
+      <a href="#hero" class="flex items-center gap-3 group">
+        <img src="assets/logo.png" alt="GYMPIRE FITNESS Logo" class="h-12 w-12 object-contain rounded-full border border-primary/30 group-hover:scale-105 transition-transform duration-300">
+        <div class="flex flex-col">
+          <span class="font-heading text-lg lg:text-xl font-black tracking-wider uppercase text-white group-hover:text-primary transition-colors">
+            Gympire<span class="text-primary"> Fitness</span>
+          </span>
+          <span class="text-[8px] tracking-widest text-neutral-400 uppercase font-semibold -mt-1">
+            The Best Gym of Bettiah
+          </span>
+        </div>
+      </a>
+
+      <!-- Desktop Navigation Menu -->
+      <nav class="hidden xl:flex items-center gap-5 lg:gap-6 font-heading font-bold text-[11px] tracking-widest uppercase text-neutral-300">
+        <a href="#hero" class="hover:text-primary transition-colors py-1">Home</a>
+        <a href="#about" class="hover:text-primary transition-colors py-1">About</a>
+        <a href="#facilities" class="hover:text-primary transition-colors py-1">Facilities</a>
+        <a href="#programs" class="hover:text-primary transition-colors py-1">Programs</a>
+        <a href="#trainers" class="hover:text-primary transition-colors py-1">Trainers</a>
+        <a href="#gallery" class="hover:text-primary transition-colors py-1">Gallery</a>
+        <a href="#media-hub" class="hover:text-primary transition-colors py-1">Videos</a>
+        <a href="#pricing" class="hover:text-primary transition-colors py-1">Membership</a>
+        <a href="#testimonials" class="hover:text-primary transition-colors py-1">Testimonials</a>
+        <a href="#contact" class="hover:text-primary transition-colors py-1">Contact</a>
+      </nav>
+
+      <!-- Theme Switcher & CTA Nav Button -->
+      <div class="hidden md:flex items-center gap-4">
+        <!-- Theme Toggle Button -->
+        <button id="theme-toggle" class="p-2.5 rounded-full bg-neutral-900/80 hover:bg-neutral-800 border border-white/10 text-primary hover:text-white transition-all duration-300 focus:outline-none" aria-label="Toggle Theme Mode">
+          <!-- Sun Icon (Default shown in dark mode to switch to light) -->
+          <svg id="theme-sun-icon" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364-6.364l-.707.707M6.343 17.657l-.707.707m0-12.728l.707.707m12.728 12.728l.707-.707M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+          </svg>
+          <!-- Moon Icon (Hidden, shown in light mode) -->
+          <svg id="theme-moon-icon" class="h-5 w-5 hidden" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z" />
+          </svg>
+        </button>
+        
+        <!-- Toggle Admin Panel shortcut -->
+        <button id="admin-toggle-btn" class="px-3 py-2 bg-neutral-900 border border-white/10 hover:border-secondary hover:text-secondary rounded text-[10px] uppercase font-heading font-black tracking-wider transition-all">
+          CMS Control
+        </button>
+
+        <a href="#inquiry" class="px-5 py-2.5 bg-secondary hover:bg-secondary-hover text-white font-heading font-black text-xs uppercase tracking-widest rounded transition-all duration-300 shadow-lg shadow-secondary/20 hover:shadow-secondary/40 hover:-translate-y-0.5">
+          Join Now
+        </a>
+      </div>
+
+      <!-- Mobile Menu Buttons -->
+      <div class="flex xl:hidden items-center gap-3">
+        <!-- Theme Toggle Mobile -->
+        <button id="theme-toggle-mobile" class="p-2 rounded-full bg-neutral-900/80 border border-white/5 text-primary focus:outline-none" aria-label="Toggle Theme Mode">
+          <svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z" />
+          </svg>
+        </button>
+        
+        <!-- Hamburger Menu Button -->
+        <button id="menu-btn" class="text-white hover:text-primary focus:outline-none transition-colors" aria-label="Toggle Navigation Menu">
+          <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Dropdown Navigation Menu -->
+    <div id="mobile-menu" class="hidden xl:hidden absolute top-full left-0 w-full bg-[#030303f2] backdrop-blur-2xl border-b border-neutral-900 flex-col items-center py-6 gap-4 font-heading font-black uppercase tracking-wider text-xs transition-all duration-300">
+      <a href="#hero" class="w-full text-center py-2.5 hover:bg-neutral-900/80 hover:text-primary transition-colors">Home</a>
+      <a href="#about" class="w-full text-center py-2.5 hover:bg-neutral-900/80 hover:text-primary transition-colors">About</a>
+      <a href="#facilities" class="w-full text-center py-2.5 hover:bg-neutral-900/80 hover:text-primary transition-colors">Facilities</a>
+      <a href="#programs" class="w-full text-center py-2.5 hover:bg-neutral-900/80 hover:text-primary transition-colors">Programs</a>
+      <a href="#trainers" class="w-full text-center py-2.5 hover:bg-neutral-900/80 hover:text-primary transition-colors">Trainers</a>
+      <a href="#gallery" class="w-full text-center py-2.5 hover:bg-neutral-900/80 hover:text-primary transition-colors">Gallery</a>
+      <a href="#media-hub" class="w-full text-center py-2.5 hover:bg-neutral-900/80 hover:text-primary transition-colors">Videos</a>
+      <a href="#pricing" class="w-full text-center py-2.5 hover:bg-neutral-900/80 hover:text-primary transition-colors">Membership</a>
+      <a href="#testimonials" class="w-full text-center py-2.5 hover:bg-neutral-900/80 hover:text-primary transition-colors">Testimonials</a>
+      <a href="#contact" class="w-full text-center py-2.5 hover:bg-neutral-900/80 hover:text-primary transition-colors">Contact</a>
+      <a href="#inquiry" class="mt-2 px-8 py-3 bg-secondary hover:bg-secondary-hover text-white text-xs uppercase tracking-widest rounded shadow-md w-11/12 text-center">Join Now</a>
+      <button onclick="document.getElementById('admin-panel').classList.toggle('hidden'); document.getElementById('admin-panel').scrollIntoView();" class="text-[9px] uppercase tracking-widest text-neutral-500 font-bold hover:text-secondary py-1">CMS Control Dashboard</button>
+    </div>
+  </header>
+
+  <!-- 1. Hero Section -->
+  <section id="hero" class="relative min-h-screen flex items-center justify-center pt-20 overflow-hidden grid-bg">
+    <!-- Hero Background Video System -->
+    <div class="absolute inset-0 z-0">
+      <!-- HTML5 Video element configured for autoplay, loop, muted, playsinline -->
+      <video id="hero-bg-video" autoplay loop muted playsinline class="w-full h-full object-cover filter brightness-50 opacity-30 transition-opacity duration-1000">
+        <!-- Stock fallback MP4 url, will be updated dynamically via script if active -->
+        <source src="https://assets.mixkit.co/videos/preview/mixkit-man-holding-dumbbells-in-a-gym-42171-large.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+      </video>
+      <!-- Fallback Image Overlay if video fails to play or loads slowly -->
+      <div id="hero-image-fallback" class="absolute inset-0 bg-cover bg-center filter brightness-50 opacity-0 transition-opacity duration-500" style="background-image: url('assets/gym-1.jpg');"></div>
+      <div class="absolute inset-0 bg-gradient-to-t from-darkBg via-darkBg/60 to-darkBg/80"></div>
+      <div class="absolute inset-0 bg-gradient-to-r from-darkBg/90 via-transparent to-darkBg/40"></div>
+    </div>
+
+    <!-- Hero Content Container -->
+    <div class="container mx-auto px-4 lg:px-8 relative z-10 py-16 flex flex-col items-center justify-center text-center">
+      <!-- Micro Badge/Rating -->
+      <div class="reveal mb-6 inline-flex items-center gap-2 bg-neutral-950/90 backdrop-blur-md px-4 py-2.5 rounded-full border border-primary/25 shadow-lg shadow-primary/5">
+        <span class="flex text-yellow-500">
+          <svg class="h-4.5 w-4.5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+        </span>
+        <span class="text-[10px] font-heading font-black tracking-widest text-neutral-100 uppercase">⭐ 5.0 Google Rating</span>
+        <span class="text-neutral-700">|</span>
+        <span class="text-[10px] font-heading font-black tracking-widest text-primary uppercase">44 Reviews</span>
+      </div>
+
+      <!-- Main Headline -->
+      <h1 class="reveal delay-100 font-heading text-4xl sm:text-5xl md:text-7xl lg:text-8xl font-black uppercase tracking-tight leading-[0.95] text-white">
+        Champaran's Biggest &<br>
+        <span class="text-gradient-gold glow-text-gold">Most Advanced Gym</span>
+      </h1>
+
+      <!-- Subheadline -->
+      <p class="reveal delay-200 mt-6 max-w-2xl text-sm sm:text-base md:text-lg text-neutral-300 leading-relaxed font-light">
+        Transform Your Body. Build Strength. Unlock Your Potential. Train with imported premium machines, specialized crossfit arenas, and elite coaching.
+      </p>
+
+      <!-- CTA Buttons -->
+      <div class="reveal delay-300 mt-10 flex flex-col sm:flex-row gap-4 justify-center w-full max-w-md sm:max-w-none">
+        <a href="#inquiry" onclick="selectInquiryGoal('Transformation')" class="px-8 py-4 bg-secondary hover:bg-secondary-hover text-white font-heading font-black text-xs uppercase tracking-widest rounded-md transition-all duration-300 shadow-xl shadow-secondary/20 hover:shadow-secondary/40 hover:-translate-y-1">
+          Join Now
+        </a>
+        <a href="#inquiry" onclick="selectInquiryGoal('Consultation')" class="px-8 py-4 bg-transparent border border-primary hover:bg-primary/10 text-primary font-heading font-black text-xs uppercase tracking-widest rounded-md transition-all duration-300 hover:-translate-y-1">
+          Book Free Consultation
+        </a>
+        <a href="#facilities" class="px-8 py-4 bg-neutral-900/80 hover:bg-neutral-800 border border-white/10 text-white font-heading font-black text-xs uppercase tracking-widest rounded-md transition-all duration-300 hover:-translate-y-1">
+          View Facilities
+        </a>
+      </div>
+
+      <!-- Animated Statistics Counters -->
+      <div class="reveal delay-400 mt-20 grid grid-cols-2 md:grid-cols-5 gap-6 w-full max-w-5xl bg-[#090909d9] backdrop-blur-md px-6 py-8 rounded-2xl border border-neutral-900 shadow-2xl relative overflow-hidden">
+        <!-- Inner Border Gradient Effect -->
+        <div class="absolute inset-x-0 top-0 h-[1px] bg-gradient-to-r from-transparent via-primary/40 to-transparent"></div>
+        
+        <!-- Stat item 1 -->
+        <div class="flex flex-col items-center">
+          <span class="stat-counter font-heading text-3xl sm:text-4xl md:text-5xl font-black text-primary glow-text-gold" data-target="5.0" data-suffix="★">0</span>
+          <span class="text-[9px] text-neutral-400 mt-2 font-black uppercase tracking-widest">Google Rating</span>
+        </div>
+        <!-- Stat item 2 -->
+        <div class="flex flex-col items-center">
+          <span class="stat-counter font-heading text-3xl sm:text-4xl md:text-5xl font-black text-secondary glow-text-blue" data-target="44" data-suffix="+">0</span>
+          <span class="text-[9px] text-neutral-400 mt-2 font-black uppercase tracking-widest">Google Reviews</span>
+        </div>
+        <!-- Stat item 3 -->
+        <div class="flex flex-col items-center">
+          <span class="stat-counter font-heading text-3xl sm:text-4xl md:text-5xl font-black text-primary glow-text-gold" data-target="100" data-suffix="%">0</span>
+          <span class="text-[9px] text-neutral-400 mt-2 font-black uppercase tracking-widest">Premium Equipment</span>
+        </div>
+        <!-- Stat item 4 -->
+        <div class="flex flex-col items-center">
+          <span class="stat-counter font-heading text-3xl sm:text-4xl md:text-5xl font-black text-secondary glow-text-blue" data-target="10" data-suffix="+">0</span>
+          <span class="text-[9px] text-neutral-400 mt-2 font-black uppercase tracking-widest">Expert Trainers</span>
+        </div>
+        <!-- Stat item 5 -->
+        <div class="flex flex-col items-center col-span-2 md:col-span-1">
+          <span class="stat-counter font-heading text-3xl sm:text-4xl md:text-5xl font-black text-primary glow-text-gold" data-target="1000" data-suffix="+">0</span>
+          <span class="text-[9px] text-neutral-400 mt-2 font-black uppercase tracking-widest">Transformations</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Scroll Indicator Arrow -->
+    <div class="absolute bottom-6 left-1/2 transform -translate-x-1/2 flex flex-col items-center z-10 pointer-events-none">
+      <span class="text-[9px] uppercase tracking-widest text-neutral-500 font-bold mb-2">Explore GYMPIRE</span>
+      <svg class="h-5 w-5 text-primary animate-bounce" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3" />
+      </svg>
+    </div>
+  </section>
+
+  <!-- 2. About Us Section -->
+  <section id="about" class="py-24 bg-darkBg overflow-hidden relative">
+    <div class="container mx-auto px-4 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
+        
+        <!-- About Left: Image layout -->
+        <div class="reveal-left lg:col-span-5 relative flex justify-center items-center">
+          <!-- Main Image -->
+          <div class="w-11/12 h-[350px] sm:h-[450px] rounded-2xl overflow-hidden border border-neutral-800 shadow-2xl relative z-10 img-zoom-container">
+            <img src="assets/gym-1.jpg" alt="GYMPIRE FITNESS interior and equipment view" class="w-full h-full object-cover img-zoom">
+            <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent"></div>
+          </div>
+          <!-- Decorative borders -->
+          <div class="absolute -bottom-4 -left-4 w-1/3 h-1/2 border-l-4 border-b-4 border-primary rounded-bl-2xl z-0"></div>
+          <div class="absolute -top-4 -right-4 w-1/3 h-1/2 border-r-4 border-t-4 border-secondary rounded-tr-2xl z-0"></div>
+          
+          <!-- Floating highlight box -->
+          <div class="absolute -bottom-6 right-6 bg-[#0c0c0cd9] border border-primary/30 px-6 py-5 rounded-xl shadow-2xl z-20 max-w-[190px] hidden sm:block backdrop-blur-md">
+            <p class="font-heading text-3xl font-black text-gradient-gold">Bettiah's</p>
+            <p class="text-xs font-bold text-neutral-300 uppercase tracking-widest mt-1">#1 Destination</p>
+            <p class="text-[10px] text-neutral-400 mt-1 leading-normal">Uncompromised quality and certified coaches.</p>
+          </div>
+        </div>
+
+        <!-- About Right: Content -->
+        <div class="reveal-right lg:col-span-7 flex flex-col justify-center">
+          <span class="text-xs font-heading font-black tracking-widest text-primary uppercase">About GYMPIRE FITNESS</span>
+          <h2 class="font-heading text-3xl sm:text-4xl md:text-5xl font-black uppercase tracking-tight mt-2 text-white leading-none">
+            Bettiah's Ultimate<br><span class="text-gradient-gold glow-text-gold">Fitness Destination</span>
+          </h2>
+          <div class="w-16 h-1.5 bg-primary mt-4 mb-6 rounded-full"></div>
+
+          <p class="text-neutral-300 leading-relaxed text-sm sm:text-base mb-8">
+            GYMPIRE FITNESS is established with the sole vision of delivering international-standard health, bodybuilding, and fitness coaching facilities to Bettiah. Strategically located on the 3rd floor above Aditya Vision on Supriya Road, we provide a massive workout floor fully air-conditioned and fitted with premium imported gym machinery. 
+          </p>
+
+          <!-- List Features -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-5 mb-8">
+            <!-- Feature Item 1 -->
+            <div class="flex items-start gap-3">
+              <span class="p-1.5 bg-primary/10 rounded border border-primary/30 text-primary mt-0.5 shrink-0">
+                <svg class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"/></svg>
+              </span>
+              <div>
+                <h3 class="font-heading font-black text-xs text-neutral-100 uppercase tracking-wider">Modern Imported Equipment</h3>
+                <p class="text-[11px] text-neutral-400 mt-1 leading-normal">Top-tier brand commercial strength machines and dumbbell sets.</p>
+              </div>
+            </div>
+
+            <!-- Feature Item 2 -->
+            <div class="flex items-start gap-3">
+              <span class="p-1.5 bg-secondary/10 rounded border border-secondary/30 text-secondary mt-0.5 shrink-0">
+                <svg class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"/></svg>
+              </span>
+              <div>
+                <h3 class="font-heading font-black text-xs text-neutral-100 uppercase tracking-wider">Spacious Workout Environment</h3>
+                <p class="text-[11px] text-neutral-400 mt-1 leading-normal">Massive layout with designated space for aerobics and stretching.</p>
+              </div>
+            </div>
+
+            <!-- Feature Item 3 -->
+            <div class="flex items-start gap-3">
+              <span class="p-1.5 bg-secondary/10 rounded border border-secondary/30 text-secondary mt-0.5 shrink-0">
+                <svg class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"/></svg>
+              </span>
+              <div>
+                <h3 class="font-heading font-black text-xs text-neutral-100 uppercase tracking-wider">Professional Elite Trainers</h3>
+                <p class="text-[11px] text-neutral-400 mt-1 leading-normal">Certified coaches who focus on scientific workout routines.</p>
+              </div>
+            </div>
+
+            <!-- Feature Item 4 -->
+            <div class="flex items-start gap-3">
+              <span class="p-1.5 bg-primary/10 rounded border border-primary/30 text-primary mt-0.5 shrink-0">
+                <svg class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"/></svg>
+              </span>
+              <div>
+                <h3 class="font-heading font-black text-xs text-neutral-100 uppercase tracking-wider">Clean & Sanitized Facilities</h3>
+                <p class="text-[11px] text-neutral-400 mt-1 leading-normal">High hygiene standard washrooms, RO drinking water, and lockers.</p>
+              </div>
+            </div>
+
+            <!-- Feature Item 5 -->
+            <div class="flex items-start gap-3">
+              <span class="p-1.5 bg-primary/10 rounded border border-primary/30 text-primary mt-0.5 shrink-0">
+                <svg class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"/></svg>
+              </span>
+              <div>
+                <h3 class="font-heading font-black text-xs text-neutral-100 uppercase tracking-wider">Personalized Guidance</h3>
+                <p class="text-[11px] text-neutral-400 mt-1 leading-normal">Individual diet blueprints and posture correction routines.</p>
+              </div>
+            </div>
+
+            <!-- Feature Item 6 -->
+            <div class="flex items-start gap-3">
+              <span class="p-1.5 bg-secondary/10 rounded border border-secondary/30 text-secondary mt-0.5 shrink-0">
+                <svg class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"/></svg>
+              </span>
+              <div>
+                <h3 class="font-heading font-black text-xs text-neutral-100 uppercase tracking-wider">Fitness for All Levels</h3>
+                <p class="text-[11px] text-neutral-400 mt-1 leading-normal">From absolute beginners to competitive sports athletes.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- CTA Buttons -->
+          <div class="flex gap-4">
+            <a href="#inquiry" class="inline-flex items-center gap-3 px-6 py-3.5 bg-primary hover:bg-primary-hover text-black font-heading font-black text-xs uppercase tracking-widest rounded transition-all duration-300 hover:gap-4 shadow-lg shadow-primary/20">
+              Start Today
+              <svg class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+            </a>
+            <a href="#media-hub" class="inline-flex items-center gap-2 px-6 py-3.5 bg-neutral-900 border border-white/10 hover:border-secondary hover:text-secondary rounded text-xs uppercase font-heading font-bold tracking-widest transition-all">
+              Watch Tour Video
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. Facilities Section -->
+  <section id="facilities" class="py-24 bg-darkCard border-y border-neutral-900 relative">
+    <div class="container mx-auto px-4 lg:px-8">
+      
+      <!-- Section Header -->
+      <div class="reveal text-center max-w-xl mx-auto mb-16">
+        <span class="text-xs font-heading font-black tracking-widest text-secondary uppercase">World-class Zone</span>
+        <h2 class="font-heading text-3xl sm:text-4xl md:text-5xl font-black uppercase tracking-tight mt-2">Premium Gym Facilities</h2>
+        <div class="w-16 h-1 bg-secondary mx-auto mt-4 mb-4 rounded-full"></div>
+        <p class="text-neutral-400 text-sm">Experience international quality gym layout designed for intense focus, safety, and ultimate recovery.</p>
+      </div>
+
+      <!-- Facilities Grid -->
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mb-16">
+        <!-- Facility Card 1: Imported Premium Machines -->
+        <div class="reveal glass-card overflow-hidden group">
+          <div class="h-60 overflow-hidden relative">
+            <img src="assets/gym-1.jpg" alt="Imported Premium Machines at Gympire Fitness" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+            <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-transparent to-transparent"></div>
+            <div class="absolute bottom-4 left-4 bg-primary text-black font-heading font-black text-[10px] uppercase tracking-widest px-3 py-1 rounded">Fitline Elite</div>
+          </div>
+          <div class="p-6">
+            <h3 class="font-heading font-black text-lg uppercase tracking-wide text-neutral-100 mb-2 group-hover:text-primary transition-colors">Imported Premium Machines</h3>
+            <p class="text-xs text-neutral-400 leading-relaxed">
+              Equipped with imported top-brand biomechanically precise machines. Includes chest press, leg press, lat pulldown, and heavy duty smith cages.
+            </p>
+          </div>
+        </div>
+
+        <!-- Facility Card 2: Cardio Zone -->
+        <div class="reveal delay-100 glass-card-blue overflow-hidden group">
+          <div class="h-60 overflow-hidden relative">
+            <img src="assets/gym-3.jpg" alt="Cardio Zone with machines" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+            <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-transparent to-transparent"></div>
+            <div class="absolute bottom-4 left-4 bg-secondary text-white font-heading font-black text-[10px] uppercase tracking-widest px-3 py-1 rounded">HIIT Zone</div>
+          </div>
+          <div class="p-6">
+            <h3 class="font-heading font-black text-lg uppercase tracking-wide text-neutral-100 mb-2 group-hover:text-secondary transition-colors">Cardio Zone</h3>
+            <p class="text-xs text-neutral-400 leading-relaxed">
+              Imported commercial treadmills, cross trainers, cycles, and rowing machines with visual digital workout tracking indicators to burn calories.
+            </p>
+          </div>
+        </div>
+
+        <!-- Facility Card 3: Free Weights & Dumbbell Zone -->
+        <div class="reveal delay-200 glass-card overflow-hidden group">
+          <div class="h-60 overflow-hidden relative">
+            <img src="assets/gym-2.jpg" alt="Free Weights section at Gympire Fitness" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+            <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-transparent to-transparent"></div>
+            <div class="absolute bottom-4 left-4 bg-primary text-black font-heading font-black text-[10px] uppercase tracking-widest px-3 py-1 rounded">Heavy Metal</div>
+          </div>
+          <div class="p-6">
+            <h3 class="font-heading font-black text-lg uppercase tracking-wide text-neutral-100 mb-2 group-hover:text-primary transition-colors">Free Weights Section</h3>
+            <p class="text-xs text-neutral-400 leading-relaxed">
+              Fully loaded dumbbells up to 50kg, pre-assembled barbells, Olympic bars, and dynamic adjustable benches to perform heavy lifting.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Additional Amenities List -->
+      <div class="reveal grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-6 bg-[#090909d9] border border-neutral-900 px-6 py-10 rounded-2xl">
+        <!-- Amenity 1 -->
+        <div class="flex flex-col items-center text-center">
+          <div class="text-primary mb-3">
+            <svg class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"/></svg>
+          </div>
+          <span class="font-heading font-black text-[10px] uppercase tracking-widest text-neutral-200">Locker Facilities</span>
+        </div>
+
+        <!-- Amenity 2 -->
+        <div class="flex flex-col items-center text-center">
+          <div class="text-secondary mb-3">
+            <svg class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M3 10h18M7 15h1m4 0h1m-7 4h12a3 3 0 003-3V8a3 3 0 00-3-3H6a3 3 0 00-3 3v8a3 3 0 003 3z"/></svg>
+          </div>
+          <span class="font-heading font-black text-[10px] uppercase tracking-widest text-neutral-200">Clean Washrooms</span>
+        </div>
+
+        <!-- Amenity 3 -->
+        <div class="flex flex-col items-center text-center">
+          <div class="text-primary mb-3">
+            <svg class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z"/></svg>
+          </div>
+          <span class="font-heading font-black text-[10px] uppercase tracking-widest text-neutral-200">Air Conditioned</span>
+        </div>
+
+        <!-- Amenity 4 -->
+        <div class="flex flex-col items-center text-center">
+          <div class="text-secondary mb-3">
+            <svg class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364-6.364l-.707.707M6.343 17.657l-.707.707m0-12.728l.707.707m12.728 12.728l.707-.707M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+          </div>
+          <span class="font-heading font-black text-[10px] uppercase tracking-widest text-neutral-200">RO Drinking Water</span>
+        </div>
+
+        <!-- Amenity 5 -->
+        <div class="flex flex-col items-center text-center">
+          <div class="text-primary mb-3">
+            <svg class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/></svg>
+          </div>
+          <span class="font-heading font-black text-[10px] uppercase tracking-widest text-neutral-200">Spacious Floor</span>
+        </div>
+
+        <!-- Amenity 6 -->
+        <div class="flex flex-col items-center text-center">
+          <div class="text-secondary mb-3">
+            <svg class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+          </div>
+          <span class="font-heading font-black text-[10px] uppercase tracking-widest text-neutral-200">CrossFit Area</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- 4. Programs Section -->
+  <section id="programs" class="py-24 bg-darkBg relative">
+    <div class="container mx-auto px-4 lg:px-8">
+      
+      <!-- Section Header -->
+      <div class="reveal text-center max-w-xl mx-auto mb-16">
+        <span class="text-xs font-heading font-black tracking-widest text-primary uppercase">Specialized Programs</span>
+        <h2 class="font-heading text-3xl sm:text-4xl md:text-5xl font-black uppercase tracking-tight mt-2">Elite Training Programs</h2>
+        <div class="w-16 h-1 bg-primary mx-auto mt-4 mb-4 rounded-full"></div>
+        <p class="text-neutral-400 text-sm">Targeted results-driven coaching packages designed to elevate your physical potential.</p>
+      </div>
+
+      <!-- Programs Grid -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        
+        <!-- Program 1: Fat Loss Program -->
+        <div class="reveal glass-card p-6 flex flex-col justify-between group">
+          <div>
+            <div class="w-12 h-12 rounded-lg bg-primary/10 border border-primary/20 text-primary flex items-center justify-center mb-6 group-hover:bg-primary group-hover:text-black transition-all duration-300 shadow-md">
+              <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z" /></svg>
+            </div>
+            <h3 class="font-heading font-black text-lg uppercase tracking-wide mb-3 text-neutral-100 group-hover:text-primary transition-colors">Fat Loss Programs</h3>
+            <p class="text-xs text-neutral-400 leading-relaxed mb-6">High-intensity calorie-blasting cardio exercises integrated with compound lifting patterns to burn adipose tissues rapidly.</p>
+          </div>
+          <a href="#inquiry" onclick="selectInquiryGoal('Fat Loss')" class="text-xs font-heading font-black uppercase tracking-wider text-primary flex items-center gap-1 hover:gap-2 transition-all">Enroll Now &rarr;</a>
+        </div>
+
+        <!-- Program 2: Weight Gain Program -->
+        <div class="reveal delay-100 glass-card-blue p-6 flex flex-col justify-between group">
+          <div>
+            <div class="w-12 h-12 rounded-lg bg-secondary/10 border border-secondary/20 text-secondary flex items-center justify-center mb-6 group-hover:bg-secondary group-hover:text-white transition-all duration-300 shadow-md">
+              <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z" /></svg>
+            </div>
+            <h3 class="font-heading font-black text-lg uppercase tracking-wide mb-3 text-neutral-100 group-hover:text-secondary transition-colors">Weight Gain Program</h3>
+            <p class="text-xs text-neutral-400 leading-relaxed mb-6">Scientific mass building exercises utilizing progressive overload protocols combined with custom high-calorie diet recommendations.</p>
+          </div>
+          <a href="#inquiry" onclick="selectInquiryGoal('Weight Gain')" class="text-xs font-heading font-black uppercase tracking-wider text-secondary flex items-center gap-1 hover:gap-2 transition-all">Enroll Now &rarr;</a>
+        </div>
+
+        <!-- Program 3: Muscle Building -->
+        <div class="reveal delay-200 glass-card p-6 flex flex-col justify-between group">
+          <div>
+            <div class="w-12 h-12 rounded-lg bg-primary/10 border border-primary/20 text-primary flex items-center justify-center mb-6 group-hover:bg-primary group-hover:text-black transition-all duration-300 shadow-md">
+              <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v1m6 11h2m-6 0h-2v4m0-11v3m0 0h.01M12 12h4.01M16 20h4M4 12h4m12 0h.01M5 8h2a1.003 1.003 0 001-1v-1a1.003 1.003 0 00-1-1H5a1.003 1.003 0 00-1 1v1a1.003 1.003 0 001 1zm7 0h2a1.003 1.003 0 001-1v-1a1.003 1.003 0 00-1-1h-2a1.003 1.003 0 00-1 1v1a1.003 1.003 0 001 1z" /></svg>
+            </div>
+            <h3 class="font-heading font-black text-lg uppercase tracking-wide mb-3 text-neutral-100 group-hover:text-primary transition-colors">Muscle Building</h3>
+            <p class="text-xs text-neutral-400 leading-relaxed mb-6">Targeted hypertrophy programs prioritizing correct posture, mind-muscle synchronization, and high protein macros guidance.</p>
+          </div>
+          <a href="#inquiry" onclick="selectInquiryGoal('Muscle Building')" class="text-xs font-heading font-black uppercase tracking-wider text-primary flex items-center gap-1 hover:gap-2 transition-all">Enroll Now &rarr;</a>
+        </div>
+
+        <!-- Program 4: Body Transformation -->
+        <div class="reveal delay-300 glass-card-blue p-6 flex flex-col justify-between group">
+          <div>
+            <div class="w-12 h-12 rounded-lg bg-secondary/10 border border-secondary/20 text-secondary flex items-center justify-center mb-6 group-hover:bg-secondary group-hover:text-white transition-all duration-300 shadow-md">
+              <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z" /></svg>
+            </div>
+            <h3 class="font-heading font-black text-lg uppercase tracking-wide mb-3 text-neutral-100 group-hover:text-secondary transition-colors">Body Transformation</h3>
+            <p class="text-xs text-neutral-400 leading-relaxed mb-6">Custom 12-week intensive recomp programs. Burn fat and build lean muscle simultaneously with biometric checkpoints.</p>
+          </div>
+          <a href="#inquiry" onclick="selectInquiryGoal('Body Transformation')" class="text-xs font-heading font-black uppercase tracking-wider text-secondary flex items-center gap-1 hover:gap-2 transition-all">Enroll Now &rarr;</a>
+        </div>
+
+        <!-- Program 5: Strength & Conditioning -->
+        <div class="reveal glass-card-blue p-6 flex flex-col justify-between group">
+          <div>
+            <div class="w-12 h-12 rounded-lg bg-secondary/10 border border-secondary/20 text-secondary flex items-center justify-center mb-6 group-hover:bg-secondary group-hover:text-white transition-all duration-300 shadow-md">
+              <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z" /></svg>
+            </div>
+            <h3 class="font-heading font-black text-lg uppercase tracking-wide mb-3 text-neutral-100 group-hover:text-secondary transition-colors">Strength & Conditioning</h3>
+            <p class="text-xs text-neutral-400 leading-relaxed mb-6">Enhance raw physical strength. Master primary lifts (squats, bench press, deadlifts) with expert guidance on biomechanics.</p>
+          </div>
+          <a href="#inquiry" onclick="selectInquiryGoal('Strength & Conditioning')" class="text-xs font-heading font-black uppercase tracking-wider text-secondary flex items-center gap-1 hover:gap-2 transition-all">Enroll Now &rarr;</a>
+        </div>
+
+        <!-- Program 6: CrossFit Training -->
+        <div class="reveal delay-100 glass-card p-6 flex flex-col justify-between group">
+          <div>
+            <div class="w-12 h-12 rounded-lg bg-primary/10 border border-primary/20 text-primary flex items-center justify-center mb-6 group-hover:bg-primary group-hover:text-black transition-all duration-300 shadow-md">
+              <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z" /></svg>
+            </div>
+            <h3 class="font-heading font-black text-lg uppercase tracking-wide mb-3 text-neutral-100 group-hover:text-primary transition-colors">CrossFit Training</h3>
+            <p class="text-xs text-neutral-400 leading-relaxed mb-6">Intense daily metabolic workouts (WODs) including kettlebell drills, slam balls, pull-up clusters, and high endurance runs.</p>
+          </div>
+          <a href="#inquiry" onclick="selectInquiryGoal('CrossFit')" class="text-xs font-heading font-black uppercase tracking-wider text-primary flex items-center gap-1 hover:gap-2 transition-all">Enroll Now &rarr;</a>
+        </div>
+
+        <!-- Program 7: Personal Training (PT) -->
+        <div class="reveal delay-200 glass-card-blue p-6 flex flex-col justify-between group">
+          <div>
+            <div class="w-12 h-12 rounded-lg bg-secondary/10 border border-secondary/20 text-secondary flex items-center justify-center mb-6 group-hover:bg-secondary group-hover:text-white transition-all duration-300 shadow-md">
+              <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z" /></svg>
+            </div>
+            <h3 class="font-heading font-black text-lg uppercase tracking-wide mb-3 text-neutral-100 group-hover:text-secondary transition-colors">Personal Training</h3>
+            <p class="text-xs text-neutral-400 leading-relaxed mb-6">Fully dedicated customized coaching, periodic body evaluations, progress monitoring, and maximum motivational enforcement.</p>
+          </div>
+          <a href="#inquiry" onclick="selectInquiryGoal('Personal Training')" class="text-xs font-heading font-black uppercase tracking-wider text-secondary flex items-center gap-1 hover:gap-2 transition-all">Enroll Now &rarr;</a>
+        </div>
+
+        <!-- Program 8: Adult Sports Conditioning -->
+        <div class="reveal delay-300 glass-card p-6 flex flex-col justify-between group">
+          <div>
+            <div class="w-12 h-12 rounded-lg bg-primary/10 border border-primary/20 text-primary flex items-center justify-center mb-6 group-hover:bg-primary group-hover:text-black transition-all duration-300 shadow-md">
+              <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 11.5V14m0-2.5v-6a1.5 1.5 0 113 0m-3 6a1.5 1.5 0 00-3 0v2a7.5 7.5 0 0015 0v-5a1.5 1.5 0 00-3 0m-6-3V11m0-5.5v-1a1.5 1.5 0 013 0v1" /></svg>
+            </div>
+            <h3 class="font-heading font-black text-lg uppercase tracking-wide mb-3 text-neutral-100 group-hover:text-primary transition-colors">Adult Sports Conditioning</h3>
+            <p class="text-xs text-neutral-400 leading-relaxed mb-6">Focused agility drills, rotational power enhancement, acceleration, and deceleration biomechanics for local sports athletes.</p>
+          </div>
+          <a href="#inquiry" onclick="selectInquiryGoal('Sports Conditioning')" class="text-xs font-heading font-black uppercase tracking-wider text-primary flex items-center gap-1 hover:gap-2 transition-all">Enroll Now &rarr;</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. Before & After Transformation Section -->
+  <section id="transformations" class="py-24 bg-darkCard border-y border-neutral-900 relative">
+    <div class="container mx-auto px-4 lg:px-8">
+      
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+        
+        <!-- Content Left -->
+        <div class="reveal-left lg:col-span-5 flex flex-col justify-center">
+          <span class="text-xs font-heading font-black tracking-widest text-primary uppercase">Success Stories</span>
+          <h2 class="font-heading text-3xl sm:text-4xl md:text-5xl font-black uppercase tracking-tight mt-2 text-white leading-none">
+            Real Results.<br><span class="text-gradient-gold glow-text-gold">Proven Transformations.</span>
+          </h2>
+          <div class="w-16 h-1.5 bg-primary mt-4 mb-6 rounded-full"></div>
+
+          <p class="text-neutral-300 leading-relaxed text-sm sm:text-base mb-6">
+            Doubt kills more dreams than failure ever will. Inspect our real member transformation outcomes coached by Raja Babu and the elite training squad at GYMPIRE.
+          </p>
+
+          <!-- Interactive Switch tabs -->
+          <div class="flex flex-wrap gap-2.5 mb-8">
+            <button onclick="switchTransformation('abhishek')" id="trans-tab-abhishek" class="trans-tab-btn active px-4 py-2 bg-primary text-black font-heading font-black text-[10px] uppercase tracking-widest rounded-md border border-primary transition-all shadow-md">
+              Abhishek Fat Loss (-18kg)
+            </button>
+            <button onclick="switchTransformation('vikash')" id="trans-tab-vikash" class="trans-tab-btn px-4 py-2 bg-neutral-900 text-neutral-400 font-heading font-black text-[10px] uppercase tracking-widest rounded-md border border-white/5 hover:border-secondary hover:text-secondary transition-all">
+              Vikash Muscle Gain (+8kg)
+            </button>
+            <button onclick="switchTransformation('rakesh')" id="trans-tab-rakesh" class="trans-tab-btn px-4 py-2 bg-neutral-900 text-neutral-400 font-heading font-black text-[10px] uppercase tracking-widest rounded-md border border-white/5 hover:border-secondary hover:text-secondary transition-all">
+              Rakesh Recomp
+            </button>
+          </div>
+
+          <div class="flex items-center gap-4 border-l-2 border-primary pl-4 mb-8">
+            <p id="transformation-desc" class="text-xs text-neutral-400 italic">
+              "Abhishek dropped 18kg of body fat in 4 months under head coach Raja Babu with customized keto cycling diet and functional power lifting workouts."
+            </p>
+          </div>
+
+          <a href="#inquiry" class="px-6 py-3.5 bg-secondary hover:bg-secondary-hover text-white font-heading font-black text-xs uppercase tracking-widest rounded shadow-lg shadow-secondary/20 self-start transition-all">
+            Join The Transformation Squad
+          </a>
+        </div>
+
+        <!-- Slider Right -->
+        <div class="reveal-right lg:col-span-7 flex justify-center">
+          <!-- Main Comparison container -->
+          <div id="active-slider" class="w-full max-w-[500px] aspect-[4/5] sm:aspect-[4/5] rounded-2xl border border-neutral-800 shadow-2xl slider-container relative">
+            <!-- After Image (Background) -->
+            <img id="slider-after-img" src="assets/gym-7.jpg" alt="Gympire member after physical transform" class="after-image object-cover w-full h-full">
+            
+            <!-- Before Image (Overlay clipped) -->
+            <div id="slider-before-container" class="before-image">
+              <img id="slider-before-img" src="assets/gym-6.jpg" alt="Gympire member before physical transform" class="object-cover w-full h-full absolute top-0 left-0 w-full h-full">
+            </div>
+
+            <!-- Handle divider -->
+            <div id="slider-handle-bar" class="slider-handle">
+              <div class="slider-handle-button">
+                <span class="text-xs font-heading font-black">&harr;</span>
+              </div>
+            </div>
+
+            <!-- Text Badges -->
+            <div class="absolute bottom-4 left-4 bg-black/85 backdrop-blur-sm border border-neutral-800 px-3 py-1 rounded text-[9px] font-heading font-black uppercase tracking-widest text-neutral-300 z-20">BEFORE</div>
+            <div class="absolute bottom-4 right-4 bg-primary/95 text-black font-heading font-black px-3 py-1 rounded text-[9px] font-heading font-black uppercase tracking-widest z-20">AFTER</div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. Trainers Section -->
+  <section id="trainers" class="py-24 bg-darkBg relative">
+    <div class="container mx-auto px-4 lg:px-8">
+      
+      <!-- Section Header -->
+      <div class="reveal text-center max-w-xl mx-auto mb-16">
+        <span class="text-xs font-heading font-black tracking-widest text-secondary uppercase">Elite Squad</span>
+        <h2 class="font-heading text-3xl sm:text-4xl md:text-5xl font-black uppercase tracking-tight mt-2">Meet Our Elite Coaches</h2>
+        <div class="w-16 h-1 bg-secondary mx-auto mt-4 mb-4 rounded-full"></div>
+        <p class="text-neutral-400 text-sm">Certified professionals focused on lifting safety, custom diet plans, and mental discipline.</p>
+      </div>
+
+      <!-- Trainers Grid -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+        
+        <!-- Trainer 1: Raja Babu -->
+        <div class="reveal glass-card overflow-hidden group">
+          <div class="h-96 overflow-hidden relative">
+            <!-- Utilizing gym-8 image as trainer photo -->
+            <img src="assets/gym-8.jpg" alt="Raja Babu - Founder & Head Coach at Gympire Fitness" class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500">
+            <div class="absolute inset-0 bg-gradient-to-t from-black via-black/30 to-transparent opacity-95"></div>
+            <!-- Social Link hover overlay -->
+            <div class="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300 bg-black/55 backdrop-blur-xs">
+              <a href="https://www.instagram.com/gympire.fitness_bth/" target="_blank" rel="noopener noreferrer" class="p-3 bg-secondary rounded-full hover:scale-110 transition-transform shadow-lg">
+                <svg class="h-6 w-6 text-white" fill="currentColor" viewBox="0 0 24 24">
+                  <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.051C.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/>
+                </svg>
+              </a>
+            </div>
+          </div>
+          <div class="p-6 relative">
+            <span class="text-[9px] font-heading font-black text-primary uppercase tracking-widest">Founder & Head Coach</span>
+            <h3 class="font-heading font-extrabold text-xl uppercase tracking-wide text-neutral-100 mt-1">Raja Babu</h3>
+            
+            <div class="flex flex-wrap gap-1.5 mt-3">
+              <span class="text-[9px] font-heading font-black bg-neutral-900 border border-white/5 text-neutral-300 px-2 py-0.5 rounded">8+ Yrs Exp</span>
+              <span class="text-[9px] font-heading font-black bg-neutral-900 border border-white/5 text-primary px-2 py-0.5 rounded">Body Recomp</span>
+              <span class="text-[9px] font-heading font-black bg-neutral-900 border border-white/5 text-secondary px-2 py-0.5 rounded">Keto Specialist</span>
+            </div>
+
+            <p class="text-xs text-neutral-400 mt-4 leading-relaxed">
+              Certified biomechanics expert, specializes in structural alignment, metabolic optimization, and premium bodybuilding programs.
+            </p>
+          </div>
+        </div>
+
+        <!-- Trainer 2: Amit Singh -->
+        <div class="reveal delay-100 glass-card overflow-hidden group">
+          <div class="h-96 overflow-hidden relative">
+            <img src="assets/gym-9.jpg" alt="Amit Singh - Senior Coach at Gympire Fitness" class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500">
+            <div class="absolute inset-0 bg-gradient-to-t from-black via-black/30 to-transparent opacity-95"></div>
+            <!-- Social Link hover overlay -->
+            <div class="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300 bg-black/55 backdrop-blur-xs">
+              <a href="https://www.instagram.com/gympire.fitness_bth/" target="_blank" rel="noopener noreferrer" class="p-3 bg-secondary rounded-full hover:scale-110 transition-transform shadow-lg">
+                <svg class="h-6 w-6 text-white" fill="currentColor" viewBox="0 0 24 24">
+                  <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.051C.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/>
+                </svg>
+              </a>
+            </div>
+          </div>
+          <div class="p-6 relative">
+            <span class="text-[9px] font-heading font-black text-secondary uppercase tracking-widest">Strength Coach</span>
+            <h3 class="font-heading font-extrabold text-xl uppercase tracking-wide text-neutral-100 mt-1">Amit Singh</h3>
+            
+            <div class="flex flex-wrap gap-1.5 mt-3">
+              <span class="text-[9px] font-heading font-black bg-neutral-900 border border-white/5 text-neutral-300 px-2 py-0.5 rounded">5+ Yrs Exp</span>
+              <span class="text-[9px] font-heading font-black bg-neutral-900 border border-white/5 text-primary px-2 py-0.5 rounded">CrossFit L1</span>
+              <span class="text-[9px] font-heading font-black bg-neutral-900 border border-white/5 text-secondary px-2 py-0.5 rounded">Conditioning</span>
+            </div>
+
+            <p class="text-xs text-neutral-400 mt-4 leading-relaxed">
+              CrossFit level-1 trainer, specializes in cardiovascular lung conditioning, weightlifting speed, and functional body control programs.
+            </p>
+          </div>
+        </div>
+
+        <!-- Trainer 3: Priya Sharma -->
+        <div class="reveal delay-200 glass-card overflow-hidden group">
+          <div class="h-96 overflow-hidden relative">
+            <img src="assets/gym-10.jpg" alt="Priya Sharma - Female Fitness Specialist at Gympire Fitness" class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500">
+            <div class="absolute inset-0 bg-gradient-to-t from-black via-black/30 to-transparent opacity-95"></div>
+            <!-- Social Link hover overlay -->
+            <div class="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300 bg-black/55 backdrop-blur-xs">
+              <a href="https://www.instagram.com/gympire.fitness_bth/" target="_blank" rel="noopener noreferrer" class="p-3 bg-secondary rounded-full hover:scale-110 transition-transform shadow-lg">
+                <svg class="h-6 w-6 text-white" fill="currentColor" viewBox="0 0 24 24">
+                  <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.051C.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/>
+                </svg>
+              </a>
+            </div>
+          </div>
+          <div class="p-6 relative">
+            <span class="text-[9px] font-heading font-black text-primary uppercase tracking-widest">Female Transformation Expert</span>
+            <h3 class="font-heading font-extrabold text-xl uppercase tracking-wide text-neutral-100 mt-1">Priya Sharma</h3>
+            
+            <div class="flex flex-wrap gap-1.5 mt-3">
+              <span class="text-[9px] font-heading font-black bg-neutral-900 border border-white/5 text-neutral-300 px-2 py-0.5 rounded">4+ Yrs Exp</span>
+              <span class="text-[9px] font-heading font-black bg-neutral-900 border border-white/5 text-primary px-2 py-0.5 rounded">Dietetics Cert</span>
+              <span class="text-[9px] font-heading font-black bg-neutral-900 border border-white/5 text-secondary px-2 py-0.5 rounded">Tone & Shape</span>
+            </div>
+
+            <p class="text-xs text-neutral-400 mt-4 leading-relaxed">
+              Certified Nutritionist, specializes in female weight management, postnatal re-conditioning, metabolic core training, and toning.
+            </p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. Advanced Image Gallery Section -->
+  <section id="gallery" class="py-24 bg-darkCard border-y border-neutral-900 relative">
+    <div class="container mx-auto px-4 lg:px-8">
+      
+      <!-- Section Header -->
+      <div class="reveal text-center max-w-xl mx-auto mb-16">
+        <span class="text-xs font-heading font-black tracking-widest text-primary uppercase">Photo Showcase</span>
+        <h2 class="font-heading text-3xl sm:text-4xl md:text-5xl font-black uppercase tracking-tight mt-2">GYMPIRE Image Gallery</h2>
+        <div class="w-16 h-1 bg-primary mx-auto mt-4 mb-4 rounded-full"></div>
+        <p class="text-neutral-400 text-sm">Filter and browse real snapshots of our premium equipment, workout floors, and member sessions.</p>
+      </div>
+
+      <!-- Gallery Filters -->
+      <div class="reveal flex flex-wrap justify-center gap-2 mb-10 font-heading font-black text-[10px] tracking-widest uppercase">
+        <button onclick="filterGallery('all')" class="gallery-filter-btn active px-5 py-2.5 bg-primary text-black rounded-full border border-primary transition-all">All Photos</button>
+        <button onclick="filterGallery('interior')" class="gallery-filter-btn px-5 py-2.5 bg-neutral-900 text-neutral-400 rounded-full border border-white/5 hover:border-secondary hover:text-secondary transition-all">Interior Layout</button>
+        <button onclick="filterGallery('equipment')" class="gallery-filter-btn px-5 py-2.5 bg-neutral-900 text-neutral-400 rounded-full border border-white/5 hover:border-secondary hover:text-secondary transition-all">Machines</button>
+        <button onclick="filterGallery('workouts')" class="gallery-filter-btn px-5 py-2.5 bg-neutral-900 text-neutral-400 rounded-full border border-white/5 hover:border-secondary hover:text-secondary transition-all">Workout Actions</button>
+        <button onclick="filterGallery('transformations')" class="gallery-filter-btn px-5 py-2.5 bg-neutral-900 text-neutral-400 rounded-full border border-white/5 hover:border-secondary hover:text-secondary transition-all">Transformations</button>
+      </div>
+
+      <!-- Gallery Masonry Grid -->
+      <div id="gallery-grid" class="reveal columns-1 sm:columns-2 md:columns-3 lg:columns-4 gap-4 space-y-4">
+        <!-- Gallery items will load dynamically or be initialized in HTML -->
+        <!-- Item 1 -->
+        <div class="gallery-item interior masonry-item glass-card overflow-hidden group cursor-pointer" onclick="openLightbox(0)">
+          <div class="img-zoom-container">
+            <img src="assets/gym-1.jpg" alt="Gympire interior neon lighting" class="w-full h-auto img-zoom rounded-2xl">
+            <div class="absolute inset-0 bg-black/50 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
+              <svg class="h-8 w-8 text-primary" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0zM10 7v3m0 0v3m0-3h3m-3 0H7"/></svg>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Item 2 -->
+        <div class="gallery-item equipment masonry-item glass-card overflow-hidden group cursor-pointer" onclick="openLightbox(1)">
+          <div class="img-zoom-container">
+            <img src="assets/gym-2.jpg" alt="Dumbbells rack and weight benches" class="w-full h-auto img-zoom rounded-2xl">
+            <div class="absolute inset-0 bg-black/50 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
+              <svg class="h-8 w-8 text-primary" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0zM10 7v3m0 0v3m0-3h3m-3 0H7"/></svg>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 3 -->
+        <div class="gallery-item equipment masonry-item glass-card overflow-hidden group cursor-pointer" onclick="openLightbox(2)">
+          <div class="img-zoom-container">
+            <img src="assets/gym-3.jpg" alt="Resistance cable machines" class="w-full h-auto img-zoom rounded-2xl">
+            <div class="absolute inset-0 bg-black/50 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
+              <svg class="h-8 w-8 text-primary" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0zM10 7v3m0 0v3m0-3h3m-3 0H7"/></svg>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 4 -->
+        <div class="gallery-item interior masonry-item glass-card overflow-hidden group cursor-pointer" onclick="openLightbox(3)">
+          <div class="img-zoom-container">
+            <img src="assets/gym-4.jpg" alt="Gympire Fitness building facade" class="w-full h-auto img-zoom rounded-2xl">
+            <div class="absolute inset-0 bg-black/50 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
+              <svg class="h-8 w-8 text-primary" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0zM10 7v3m0 0v3m0-3h3m-3 0H7"/></svg>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 5 -->
+        <div class="gallery-item workouts masonry-item glass-card overflow-hidden group cursor-pointer" onclick="openLightbox(4)">
+          <div class="img-zoom-container">
+            <img src="assets/gym-5.jpg" alt="Squat rack lifting training" class="w-full h-auto img-zoom rounded-2xl">
+            <div class="absolute inset-0 bg-black/50 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
+              <svg class="h-8 w-8 text-primary" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0zM10 7v3m0 0v3m0-3h3m-3 0H7"/></svg>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 6 -->
+        <div class="gallery-item transformations masonry-item glass-card overflow-hidden group cursor-pointer" onclick="openLightbox(5)">
+          <div class="img-zoom-container">
+            <img src="assets/gym-6.jpg" alt="Body transform state 1" class="w-full h-auto img-zoom rounded-2xl">
+            <div class="absolute inset-0 bg-black/50 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
+              <svg class="h-8 w-8 text-primary" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0zM10 7v3m0 0v3m0-3h3m-3 0H7"/></svg>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 7 -->
+        <div class="gallery-item transformations masonry-item glass-card overflow-hidden group cursor-pointer" onclick="openLightbox(6)">
+          <div class="img-zoom-container">
+            <img src="assets/gym-7.jpg" alt="Body transform state 2" class="w-full h-auto img-zoom rounded-2xl">
+            <div class="absolute inset-0 bg-black/50 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
+              <svg class="h-8 w-8 text-primary" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0zM10 7v3m0 0v3m0-3h3m-3 0H7"/></svg>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 8 -->
+        <div class="gallery-item workouts masonry-item glass-card overflow-hidden group cursor-pointer" onclick="openLightbox(7)">
+          <div class="img-zoom-container">
+            <img src="assets/gym-11.jpg" alt="Leg training session" class="w-full h-auto img-zoom rounded-2xl">
+            <div class="absolute inset-0 bg-black/50 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
+              <svg class="h-8 w-8 text-primary" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0zM10 7v3m0 0v3m0-3h3m-3 0H7"/></svg>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- 8. Dedicated GYMPIRE Fitness Media Hub Section (Videos) -->
+  <section id="media-hub" class="py-24 bg-darkBg relative overflow-hidden">
+    <div class="container mx-auto px-4 lg:px-8">
+      
+      <!-- Section Header -->
+      <div class="reveal flex flex-col md:flex-row md:justify-between md:items-end mb-16">
+        <div>
+          <span class="text-xs font-heading font-black tracking-widest text-secondary uppercase">Video Center</span>
+          <h2 class="font-heading text-3xl sm:text-4xl md:text-5xl font-black uppercase tracking-tight mt-2">GYMPIRE Media Hub</h2>
+          <div class="w-16 h-1.5 bg-secondary mt-4 mb-4 md:mb-0 rounded-full"></div>
+        </div>
+        <p class="text-neutral-400 text-sm max-w-md">
+          Explore workout routines, gym tours, functional crossfit WOD sessions, and member transformations in action.
+        </p>
+      </div>
+
+      <!-- Categories Tabs -->
+      <div class="reveal flex flex-wrap gap-2.5 mb-10 font-heading font-black text-[10px] tracking-widest uppercase border-b border-neutral-900 pb-6">
+        <button onclick="filterVideos('all')" class="video-tab-btn active px-4 py-2 bg-secondary text-white rounded border border-secondary transition-all">All Videos</button>
+        <button onclick="filterVideos('transformation')" class="video-tab-btn px-4 py-2 bg-neutral-900 text-neutral-400 rounded border border-white/5 hover:border-primary hover:text-primary transition-all">Transformations</button>
+        <button onclick="filterVideos('tour')" class="video-tab-btn px-4 py-2 bg-neutral-900 text-neutral-400 rounded border border-white/5 hover:border-primary hover:text-primary transition-all">Gym Tours</button>
+        <button onclick="filterVideos('workout')" class="video-tab-btn px-4 py-2 bg-neutral-900 text-neutral-400 rounded border border-white/5 hover:border-primary hover:text-primary transition-all">Workout Clips</button>
+        <button onclick="filterVideos('crossfit')" class="video-tab-btn px-4 py-2 bg-neutral-900 text-neutral-400 rounded border border-white/5 hover:border-primary hover:text-primary transition-all">CrossFit Sessions</button>
+        <button onclick="filterVideos('reels')" class="video-tab-btn px-4 py-2 bg-neutral-900 text-neutral-400 rounded border border-white/5 hover:border-primary hover:text-primary transition-all">Instagram Reels</button>
+      </div>
+
+      <!-- Dynamic Video Grid -->
+      <div id="video-grid" class="reveal grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
+        <!-- Rendered dynamically by script.js from localStorage -->
+      </div>
+      
+    </div>
+  </section>
+
+  <!-- 8b. CMS Admin Dashboard Panel (Collapsible/Hidden by default) -->
+  <section id="admin-panel" class="hidden py-16 bg-[#090909] border-t border-neutral-900 relative">
+    <div class="container mx-auto px-4 lg:px-8 max-w-4xl">
+      <div class="bg-black/80 border border-secondary/30 rounded-2xl p-8 shadow-2xl relative">
+        <div class="absolute inset-x-0 top-0 h-[2px] bg-gradient-to-r from-transparent via-secondary to-transparent"></div>
+        
+        <div class="flex justify-between items-start mb-6">
+          <div>
+            <h3 class="font-heading text-xl font-black uppercase tracking-wider text-neutral-100 flex items-center gap-2">
+              <span class="w-3 h-3 bg-secondary rounded-full animate-ping"></span>
+              Admin Media Upload Console
+            </h3>
+            <p class="text-xs text-neutral-400 mt-1">Add videos or photos to the Media Hub. Changes immediately persist in browser cache.</p>
+          </div>
+          <button onclick="document.getElementById('admin-panel').classList.add('hidden')" class="text-xs text-neutral-500 hover:text-white uppercase font-heading font-bold tracking-wider">
+            Close &times;
+          </button>
+        </div>
+
+        <form id="admin-upload-form" class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+          <!-- Title -->
+          <div class="flex flex-col col-span-2 sm:col-span-1">
+            <label for="admin-title" class="font-heading text-[10px] font-black uppercase tracking-widest text-neutral-400 mb-2">Video/Media Title *</label>
+            <input type="text" id="admin-title" placeholder="e.g. CrossFit Heavy Snatch Session" required class="bg-neutral-950 border border-neutral-800 focus:border-secondary focus:outline-none rounded px-4 py-3 text-xs text-white transition-colors">
+          </div>
+
+          <!-- Category -->
+          <div class="flex flex-col col-span-2 sm:col-span-1">
+            <label for="admin-category" class="font-heading text-[10px] font-black uppercase tracking-widest text-neutral-400 mb-2">Select Category *</label>
+            <select id="admin-category" required class="bg-neutral-950 border border-neutral-800 focus:border-secondary focus:outline-none rounded px-4 py-3 text-xs text-neutral-400 transition-colors">
+              <option value="" disabled selected>Choose a category</option>
+              <option value="transformation">Transformation Video</option>
+              <option value="tour">Gym Tour Video</option>
+              <option value="workout">Workout Exercise Clip</option>
+              <option value="crossfit">CrossFit Session</option>
+              <option value="reels">Instagram Reels Showcase</option>
+              <option value="event">Event Video</option>
+            </select>
+          </div>
+
+          <!-- Video URL -->
+          <div class="flex flex-col col-span-2">
+            <label for="admin-url" class="font-heading text-[10px] font-black uppercase tracking-widest text-neutral-400 mb-2">Video Source URL (MP4, YouTube, or Reels Link) *</label>
+            <input type="url" id="admin-url" placeholder="https://example.com/video.mp4 or https://youtube.com/embed/..." required class="bg-neutral-950 border border-neutral-800 focus:border-secondary focus:outline-none rounded px-4 py-3 text-xs text-white transition-colors">
+            <p class="text-[9px] text-neutral-500 mt-1">Supports raw MP4 links, YouTube embeds, and stock video pathways.</p>
+          </div>
+
+          <!-- Thumbnail URL -->
+          <div class="flex flex-col col-span-2">
+            <label for="admin-thumb" class="font-heading text-[10px] font-black uppercase tracking-widest text-neutral-400 mb-2">Thumbnail Image Link (Optional)</label>
+            <input type="url" id="admin-thumb" placeholder="https://example.com/thumbnail.jpg" class="bg-neutral-950 border border-neutral-800 focus:border-secondary focus:outline-none rounded px-4 py-3 text-xs text-white transition-colors">
+            <p class="text-[9px] text-neutral-500 mt-1">If left blank, a default premium gym layout image will represent this video.</p>
+          </div>
+
+          <!-- Submit Button -->
+          <div class="col-span-2 mt-4">
+            <button type="submit" class="w-full py-4 bg-secondary hover:bg-secondary-hover text-white font-heading font-black text-xs uppercase tracking-widest rounded-md shadow-lg shadow-secondary/20 transition-all">
+              Upload Video to CMS Library
+            </button>
+          </div>
+        </form>
+
+        <!-- CMS Current list display -->
+        <div class="mt-8 border-t border-neutral-900 pt-6">
+          <h4 class="font-heading text-xs font-black uppercase tracking-widest text-neutral-300 mb-4">Current Active Uploads</h4>
+          <div id="admin-uploads-list" class="space-y-2 max-h-48 overflow-y-auto pr-2">
+            <!-- Populated via script -->
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 9. Membership Plans Section -->
+  <section id="pricing" class="py-24 bg-darkCard border-y border-neutral-900 relative">
+    <div class="container mx-auto px-4 lg:px-8">
+      
+      <!-- Section Header -->
+      <div class="reveal text-center max-w-xl mx-auto mb-16">
+        <span class="text-xs font-heading font-black tracking-widest text-primary uppercase">Membership Packages</span>
+        <h2 class="font-heading text-3xl sm:text-4xl md:text-5xl font-black uppercase tracking-tight mt-2">Choose Your Pricing Plan</h2>
+        <div class="w-16 h-1 bg-primary mx-auto mt-4 mb-4 rounded-full"></div>
+        <p class="text-neutral-400 text-sm">Flexible gym membership rates tailored for every workout goal and budget constraint.</p>
+      </div>
+
+      <!-- Pricing Grid -->
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+        
+        <!-- Plan 1: Monthly -->
+        <div class="reveal glass-card p-8 flex flex-col justify-between relative overflow-hidden group">
+          <div>
+            <h3 class="font-heading text-lg font-black uppercase tracking-wider text-neutral-300">Monthly</h3>
+            <p class="text-[10px] text-neutral-500 mt-1 uppercase font-bold tracking-wider">Perfect beginner trial package</p>
+            
+            <div class="flex items-baseline mt-6 mb-8">
+              <span class="text-sm font-heading font-bold text-neutral-400">₹</span>
+              <span class="font-heading text-5xl font-black text-white group-hover:text-primary transition-colors">1,200</span>
+              <span class="text-xs text-neutral-500 ml-2">/ month</span>
+            </div>
+
+            <ul class="space-y-4 text-xs text-neutral-300 border-t border-neutral-900/60 pt-6 font-medium">
+              <li class="flex items-center gap-3">
+                <span class="text-primary"><svg class="h-4.5 w-4.5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3.5" d="M5 13l4 4L19 7"/></svg></span>
+                All Access Gym & Cardio Floor
+              </li>
+              <li class="flex items-center gap-3">
+                <span class="text-primary"><svg class="h-4.5 w-4.5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3.5" d="M5 13l4 4L19 7"/></svg></span>
+                Locker Room Access
+              </li>
+              <li class="flex items-center gap-3">
+                <span class="text-primary"><svg class="h-4.5 w-4.5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3.5" d="M5 13l4 4L19 7"/></svg></span>
+                Certified Floor Trainers help
+              </li>
+              <li class="flex items-center gap-3 text-neutral-500 line-through">
+                <span>&times;</span>
+                CrossFit WOD Sessions access
+              </li>
+              <li class="flex items-center gap-3 text-neutral-500 line-through">
+                <span>&times;</span>
+                Diet Charts & Dietician help
+              </li>
+            </ul>
+          </div>
+
+          <div class="mt-8 space-y-3">
+            <a href="#inquiry" onclick="selectInquiryPlan('Monthly')" class="block w-full text-center py-3 bg-neutral-900 border border-neutral-800 hover:border-primary text-white font-heading font-black text-xs uppercase tracking-wider rounded transition-all">
+              Choose Plan
+            </a>
+            <a href="https://wa.me/919123456789?text=Hello%20Gympire%20Fitness%2C%20I%20am%20interested%20in%20the%20Monthly%20Membership%20Plan.%20Please%20guide%20me%20further." target="_blank" rel="noopener noreferrer" class="block w-full text-center py-2.5 bg-green-600/10 hover:bg-green-600 border border-green-600/20 text-green-500 hover:text-white font-heading font-black text-[10px] uppercase tracking-wider rounded transition-all">
+              Inquire on WhatsApp
+            </a>
+          </div>
+        </div>
+
+        <!-- Plan 2: Quarterly -->
+        <div class="reveal delay-100 glass-card-blue p-8 flex flex-col justify-between relative overflow-hidden group">
+          <div>
+            <h3 class="font-heading text-lg font-black uppercase tracking-wider text-neutral-300">Quarterly</h3>
+            <p class="text-[10px] text-neutral-500 mt-1 uppercase font-bold tracking-wider">3-Month transformation builder</p>
+            
+            <div class="flex items-baseline mt-6 mb-8">
+              <span class="text-sm font-heading font-bold text-neutral-400">₹</span>
+              <span class="font-heading text-5xl font-black text-white group-hover:text-secondary transition-colors">3,200</span>
+              <span class="text-xs text-neutral-500 ml-2">/ 3 months</span>
+            </div>
+
+            <ul class="space-y-4 text-xs text-neutral-300 border-t border-neutral-900/60 pt-6 font-medium">
+              <li class="flex items-center gap-3">
+                <span class="text-secondary"><svg class="h-4.5 w-4.5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3.5" d="M5 13l4 4L19 7"/></svg></span>
+                All Access Gym & Cardio Floor
+              </li>
+              <li class="flex items-center gap-3">
+                <span class="text-secondary"><svg class="h-4.5 w-4.5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3.5" d="M5 13l4 4L19 7"/></svg></span>
+                Locker Room Access
+              </li>
+              <li class="flex items-center gap-3">
+                <span class="text-secondary"><svg class="h-4.5 w-4.5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3.5" d="M5 13l4 4L19 7"/></svg></span>
+                Certified Floor Trainers help
+              </li>
+              <li class="flex items-center gap-3">
+                <span class="text-secondary"><svg class="h-4.5 w-4.5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3.5" d="M5 13l4 4L19 7"/></svg></span>
+                CrossFit Zone Access
+              </li>
+              <li class="flex items-center gap-3 text-neutral-500 line-through">
+                <span>&times;</span>
+                Diet Charts & Dietician help
+              </li>
+            </ul>
+          </div>
+
+          <div class="mt-8 space-y-3">
+            <a href="#inquiry" onclick="selectInquiryPlan('Quarterly')" class="block w-full text-center py-3 bg-neutral-900 border border-neutral-800 hover:border-secondary text-white font-heading font-black text-xs uppercase tracking-wider rounded transition-all">
+              Choose Plan
+            </a>
+            <a href="https://wa.me/919123456789?text=Hello%20Gympire%20Fitness%2C%20I%20am%20interested%20in%20the%20Quarterly%20Membership%20Plan.%20Please%20guide%20me%20further." target="_blank" rel="noopener noreferrer" class="block w-full text-center py-2.5 bg-green-600/10 hover:bg-green-600 border border-green-600/20 text-green-500 hover:text-white font-heading font-black text-[10px] uppercase tracking-wider rounded transition-all">
+              Inquire on WhatsApp
+            </a>
+          </div>
+        </div>
+
+        <!-- Plan 3: Half-Yearly (Most Popular Badge) -->
+        <div class="reveal delay-200 glass-card p-8 flex flex-col justify-between relative overflow-hidden border-2 border-primary group">
+          <!-- Most Popular Badge -->
+          <div class="absolute top-0 right-0 bg-primary text-black font-heading font-black text-[9px] uppercase tracking-widest px-4 py-1.5 rounded-bl-lg shadow-md">
+            Most Popular
+          </div>
+          
+          <div>
+            <h3 class="font-heading text-lg font-black uppercase tracking-wider text-primary">Half-Yearly</h3>
+            <p class="text-[10px] text-neutral-500 mt-1 uppercase font-bold tracking-wider">Ultimate lifestyle build</p>
+            
+            <div class="flex items-baseline mt-6 mb-8">
+              <span class="text-sm font-heading font-bold text-neutral-400">₹</span>
+              <span class="font-heading text-5xl font-black text-white group-hover:text-primary transition-colors">5,500</span>
+              <span class="text-xs text-neutral-500 ml-2">/ 6 months</span>
+            </div>
+
+            <ul class="space-y-4 text-xs text-neutral-300 border-t border-neutral-900/60 pt-6 font-medium">
+              <li class="flex items-center gap-3">
+                <span class="text-primary"><svg class="h-4.5 w-4.5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3.5" d="M5 13l4 4L19 7"/></svg></span>
+                All Access Gym & Cardio Floor
+              </li>
+              <li class="flex items-center gap-3">
+                <span class="text-primary"><svg class="h-4.5 w-4.5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3.5" d="M5 13l4 4L19 7"/></svg></span>
+                Locker Room Access
+              </li>
+              <li class="flex items-center gap-3">
+                <span class="text-primary"><svg class="h-4.5 w-4.5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3.5" d="M5 13l4 4L19 7"/></svg></span>
+                Certified Floor Trainers help
+              </li>
+              <li class="flex items-center gap-3">
+                <span class="text-primary"><svg class="h-4.5 w-4.5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3.5" d="M5 13l4 4L19 7"/></svg></span>
+                CrossFit Zone Access
+              </li>
+              <li class="flex items-center gap-3">
+                <span class="text-primary"><svg class="h-4.5 w-4.5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3.5" d="M5 13l4 4L19 7"/></svg></span>
+                Diet Charts & Dietician help
+              </li>
+            </ul>
+          </div>
+
+          <div class="mt-8 space-y-3">
+            <a href="#inquiry" onclick="selectInquiryPlan('Half-Yearly')" class="block w-full text-center py-3.5 bg-primary hover:bg-primary-hover text-black font-heading font-black text-xs uppercase tracking-wider rounded shadow-lg shadow-primary/20 hover:shadow-primary/40 transition-all">
+              Choose Plan
+            </a>
+            <a href="https://wa.me/919123456789?text=Hello%20Gympire%20Fitness%2C%20I%20am%20interested%20in%20the%20Half-Yearly%20Membership%20Plan.%20Please%20share%20discount%20details." target="_blank" rel="noopener noreferrer" class="block w-full text-center py-2.5 bg-green-600/10 hover:bg-green-600 border border-green-600/20 text-green-500 hover:text-white font-heading font-black text-[10px] uppercase tracking-wider rounded transition-all">
+              Inquire on WhatsApp
+            </a>
+          </div>
+        </div>
+
+        <!-- Plan 4: Annual -->
+        <div class="reveal delay-300 glass-card-blue p-8 flex flex-col justify-between relative overflow-hidden group">
+          <div>
+            <h3 class="font-heading text-lg font-black uppercase tracking-wider text-neutral-300">Annual</h3>
+            <p class="text-[10px] text-neutral-500 mt-1 uppercase font-bold tracking-wider">Unbeatable value transformation</p>
+            
+            <div class="flex items-baseline mt-6 mb-8">
+              <span class="text-sm font-heading font-bold text-neutral-400">₹</span>
+              <span class="font-heading text-5xl font-black text-white group-hover:text-secondary transition-colors">9,999</span>
+              <span class="text-xs text-neutral-500 ml-2">/ year</span>
+            </div>
+
+            <ul class="space-y-4 text-xs text-neutral-300 border-t border-neutral-900/60 pt-6 font-medium">
+              <li class="flex items-center gap-3">
+                <span class="text-secondary"><svg class="h-4.5 w-4.5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3.5" d="M5 13l4 4L19 7"/></svg></span>
+                All Access Gym & Cardio Floor
+              </li>
+              <li class="flex items-center gap-3">
+                <span class="text-secondary"><svg class="h-4.5 w-4.5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3.5" d="M5 13l4 4L19 7"/></svg></span>
+                Locker Room Access
+              </li>
+              <li class="flex items-center gap-3">
+                <span class="text-secondary"><svg class="h-4.5 w-4.5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3.5" d="M5 13l4 4L19 7"/></svg></span>
+                Certified Floor Trainers help
+              </li>
+              <li class="flex items-center gap-3">
+                <span class="text-secondary"><svg class="h-4.5 w-4.5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3.5" d="M5 13l4 4L19 7"/></svg></span>
+                CrossFit Zone Access
+              </li>
+              <li class="flex items-center gap-3">
+                <span class="text-secondary"><svg class="h-4.5 w-4.5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3.5" d="M5 13l4 4L19 7"/></svg></span>
+                Diet Charts & Dietician help
+              </li>
+            </ul>
+          </div>
+
+          <div class="mt-8 space-y-3">
+            <a href="#inquiry" onclick="selectInquiryPlan('Annual')" class="block w-full text-center py-3 bg-neutral-900 border border-neutral-800 hover:border-secondary text-white font-heading font-black text-xs uppercase tracking-wider rounded transition-all">
+              Choose Plan
+            </a>
+            <a href="https://wa.me/919123456789?text=Hello%20Gympire%20Fitness%2C%20I%20am%20interested%20in%20the%20Annual%20Membership%20Plan.%20Please%20guide%20me%20further." target="_blank" rel="noopener noreferrer" class="block w-full text-center py-2.5 bg-green-600/10 hover:bg-green-600 border border-green-600/20 text-green-500 hover:text-white font-heading font-black text-[10px] uppercase tracking-wider rounded transition-all">
+              Inquire on WhatsApp
+            </a>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- 10. Testimonials Section -->
+  <section id="testimonials" class="py-24 bg-darkBg relative overflow-hidden">
+    <div class="container mx-auto px-4 lg:px-8">
+      
+      <!-- Section Header -->
+      <div class="reveal text-center max-w-xl mx-auto mb-16">
+        <span class="text-xs font-heading font-black tracking-widest text-secondary uppercase">Google Reviews</span>
+        <h2 class="font-heading text-3xl sm:text-4xl md:text-5xl font-black uppercase tracking-tight mt-2">What Our Members Say</h2>
+        <div class="w-16 h-1 bg-secondary mx-auto mt-4 mb-4 rounded-full"></div>
+        <p class="text-neutral-400 text-sm">Real direct feedback scraped from Google Maps local profiles of transformed members.</p>
+      </div>
+
+      <!-- Testimonial Slider Carousel Container -->
+      <div class="reveal max-w-3xl mx-auto relative px-4">
+        
+        <!-- Track Frame -->
+        <div class="overflow-hidden bg-[#0c0c0cd9] border border-neutral-900 rounded-2xl shadow-2xl relative">
+          <!-- Top progress bar color effect -->
+          <div class="absolute inset-x-0 top-0 h-[2px] bg-gradient-to-r from-transparent via-primary to-transparent"></div>
+          
+          <div id="testimonials-track" class="carousel-track">
+            
+            <!-- Slide 1 -->
+            <div class="carousel-slide p-8 sm:p-12 flex flex-col items-center text-center">
+              <span class="flex text-yellow-500 mb-6 gap-1 justify-center">
+                <!-- 5 stars -->
+                <svg class="h-6 w-6" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                <svg class="h-6 w-6" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                <svg class="h-6 w-6" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                <svg class="h-6 w-6" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                <svg class="h-6 w-6" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+              </span>
+              <p class="font-heading font-extrabold text-xl sm:text-2xl text-neutral-100 italic mb-6 leading-snug">
+                "Best atmosphere with good space."
+              </p>
+              <div class="h-px w-12 bg-primary my-4"></div>
+              <span class="font-heading font-black text-xs uppercase tracking-widest text-primary">Abhishek Mishra</span>
+              <span class="text-[10px] text-neutral-500 mt-1 uppercase font-semibold">Verified Member</span>
+            </div>
+            
+            <!-- Slide 2 -->
+            <div class="carousel-slide p-8 sm:p-12 flex flex-col items-center text-center">
+              <span class="flex text-yellow-500 mb-6 gap-1 justify-center">
+                <!-- 5 stars -->
+                <svg class="h-6 w-6" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                <svg class="h-6 w-6" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                <svg class="h-6 w-6" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                <svg class="h-6 w-6" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                <svg class="h-6 w-6" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+              </span>
+              <p class="font-heading font-extrabold text-xl sm:text-2xl text-neutral-100 italic mb-6 leading-snug">
+                "Good gym with modern equipment and supportive trainers."
+              </p>
+              <div class="h-px w-12 bg-primary my-4"></div>
+              <span class="font-heading font-black text-xs uppercase tracking-widest text-primary">Rakesh Kumar</span>
+              <span class="text-[10px] text-neutral-500 mt-1 uppercase font-semibold">Verified Member</span>
+            </div>
+
+            <!-- Slide 3 -->
+            <div class="carousel-slide p-8 sm:p-12 flex flex-col items-center text-center">
+              <span class="flex text-yellow-500 mb-6 gap-1 justify-center">
+                <!-- 5 stars -->
+                <svg class="h-6 w-6" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                <svg class="h-6 w-6" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                <svg class="h-6 w-6" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                <svg class="h-6 w-6" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                <svg class="h-6 w-6" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+              </span>
+              <p class="font-heading font-extrabold text-xl sm:text-2xl text-neutral-100 italic mb-6 leading-snug">
+                "Excellent place to build body."
+              </p>
+              <div class="h-px w-12 bg-primary my-4"></div>
+              <span class="font-heading font-black text-xs uppercase tracking-widest text-primary">Vikash Pandey</span>
+              <span class="text-[10px] text-neutral-500 mt-1 uppercase font-semibold">Verified Member</span>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- Slider Arrows -->
+        <button id="prev-testimonial" class="absolute left-0 top-1/2 transform -translate-y-1/2 -translate-x-3 sm:-translate-x-12 w-10 h-10 rounded-full bg-neutral-900 border border-neutral-800 flex items-center justify-center text-white hover:border-primary hover:text-primary transition-all duration-300 z-20 focus:outline-none">
+          &larr;
+        </button>
+        <button id="next-testimonial" class="absolute right-0 top-1/2 transform -translate-y-1/2 translate-x-3 sm:translate-x-12 w-10 h-10 rounded-full bg-neutral-900 border border-neutral-800 flex items-center justify-center text-white hover:border-primary hover:text-primary transition-all duration-300 z-20 focus:outline-none">
+          &rarr;
+        </button>
+
+        <!-- Slider Dots Indicators -->
+        <div id="testimonials-dots" class="flex justify-center gap-2 mt-8"></div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- 11. Instagram Integration Section -->
+  <section id="instagram" class="py-24 bg-darkCard border-y border-neutral-900 relative">
+    <div class="container mx-auto px-4 lg:px-8">
+      
+      <!-- Section Header -->
+      <div class="reveal text-center max-w-xl mx-auto mb-16">
+        <span class="text-xs font-heading font-black tracking-widest text-primary uppercase">Social Feed</span>
+        <h2 class="font-heading text-3xl sm:text-4xl md:text-5xl font-black uppercase tracking-tight mt-2">Follow Us On Instagram</h2>
+        <div class="w-16 h-1 bg-primary mx-auto mt-4 mb-4 rounded-full"></div>
+        <p class="text-neutral-400 text-sm">Stay inspired! Catch daily training feeds, Reels highlights, and workout updates.</p>
+      </div>
+
+      <!-- Instagram Grid -->
+      <div class="reveal grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-4">
+        <!-- Post 1 -->
+        <a href="https://www.instagram.com/gympire.fitness_bth/" target="_blank" rel="noopener noreferrer" class="block aspect-square rounded-xl overflow-hidden relative group border border-neutral-900 shadow-md">
+          <img src="assets/gym-1.jpg" alt="Instagram Post - Gym interior" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+          <div class="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center text-white font-heading font-black text-[10px] uppercase tracking-widest">
+            View Post
+          </div>
+        </a>
+        <!-- Post 2 -->
+        <a href="https://www.instagram.com/gympire.fitness_bth/" target="_blank" rel="noopener noreferrer" class="block aspect-square rounded-xl overflow-hidden relative group border border-neutral-900 shadow-md">
+          <img src="assets/gym-2.jpg" alt="Instagram Post - Weights" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+          <div class="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center text-white font-heading font-black text-[10px] uppercase tracking-widest">
+            View Post
+          </div>
+        </a>
+        <!-- Post 3 -->
+        <a href="https://www.instagram.com/gympire.fitness_bth/" target="_blank" rel="noopener noreferrer" class="block aspect-square rounded-xl overflow-hidden relative group border border-neutral-900 shadow-md">
+          <img src="assets/gym-3.jpg" alt="Instagram Post - Machines" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+          <div class="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center text-white font-heading font-black text-[10px] uppercase tracking-widest">
+            View Post
+          </div>
+        </a>
+        <!-- Post 4 -->
+        <a href="https://www.instagram.com/gympire.fitness_bth/" target="_blank" rel="noopener noreferrer" class="block aspect-square rounded-xl overflow-hidden relative group border border-neutral-900 shadow-md">
+          <img src="assets/gym-4.jpg" alt="Instagram Post - Facade" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+          <div class="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center text-white font-heading font-black text-[10px] uppercase tracking-widest">
+            View Post
+          </div>
+        </a>
+        <!-- Post 5 -->
+        <a href="https://www.instagram.com/gympire.fitness_bth/" target="_blank" rel="noopener noreferrer" class="block aspect-square rounded-xl overflow-hidden relative group border border-neutral-900 shadow-md">
+          <img src="assets/gym-11.jpg" alt="Instagram Post - Workout" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+          <div class="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center text-white font-heading font-black text-[10px] uppercase tracking-widest">
+            View Post
+          </div>
+        </a>
+        <!-- Post 6 -->
+        <a href="https://www.instagram.com/gympire.fitness_bth/" target="_blank" rel="noopener noreferrer" class="block aspect-square rounded-xl overflow-hidden relative group border border-neutral-900 shadow-md">
+          <img src="assets/gym-12.jpg" alt="Instagram Post - Equipment" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+          <div class="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center text-white font-heading font-black text-[10px] uppercase tracking-widest">
+            View Post
+          </div>
+        </a>
+      </div>
+
+      <!-- Instagram CTA Button -->
+      <div class="reveal mt-12 text-center">
+        <a href="https://www.instagram.com/gympire.fitness_bth/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-3 px-8 py-3.5 bg-gradient-to-r from-[#833ab4] via-[#fd1d1d] to-[#fcb045] text-white font-heading font-black text-xs uppercase tracking-widest rounded-md shadow-xl hover:-translate-y-0.5 transition-all">
+          Follow @gympire.fitness_bth
+        </a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- 12. Contact & Lead Generation Section -->
+  <section id="contact" class="py-24 bg-darkBg relative overflow-hidden">
+    <div class="container mx-auto px-4 lg:px-8">
+      
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-stretch">
+        
+        <!-- Contact Details Left -->
+        <div class="reveal-left lg:col-span-5 flex flex-col justify-between">
+          <div>
+            <span class="text-xs font-heading font-black tracking-widest text-primary uppercase">Find Us</span>
+            <h2 class="font-heading text-3xl sm:text-4xl md:text-5xl font-black uppercase tracking-tight mt-2 text-white leading-none">
+              Start Your Journey<br><span class="text-gradient-gold glow-text-gold">Today at GYMPIRE.</span>
+            </h2>
+            <div class="w-16 h-1.5 bg-primary mt-4 mb-8 rounded-full"></div>
+
+            <div class="space-y-6">
+              <!-- Address -->
+              <div class="flex items-start gap-4">
+                <div class="p-3 bg-primary/10 border border-primary/20 text-primary rounded-lg shrink-0">
+                  <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+                </div>
+                <div>
+                  <h3 class="font-heading font-black text-xs uppercase tracking-wider text-neutral-200">Gym Location</h3>
+                  <p class="text-xs text-neutral-400 mt-1 leading-relaxed">
+                    GYMPIRE FITNESS<br>
+                    3rd Floor, Supriya Road, Above Aditya Vision,<br>
+                    Kamalnath Nagar, Bettiah, Bihar 845438, India
+                  </p>
+                </div>
+              </div>
+
+              <!-- Owner Support -->
+              <div class="flex items-start gap-4">
+                <div class="p-3 bg-secondary/10 border border-secondary/20 text-secondary rounded-lg shrink-0">
+                  <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.94.725l.548 2.2a1 1 0 01-.321.988l-1.305.98a10.582 10.582 0 004.872 4.872l.98-1.305a1 1 0 01.988-.321l2.2.548a1 1 0 01.725.94V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+                </div>
+                <div>
+                  <h3 class="font-heading font-black text-xs uppercase tracking-wider text-neutral-200">Call Support</h3>
+                  <p class="text-xs text-neutral-400 mt-1 leading-normal">
+                    Owner: Raja Babu<br>
+                    <a href="tel:+919123456789" class="hover:text-primary transition-colors font-bold">+91 91234 56789</a>
+                  </p>
+                </div>
+              </div>
+
+              <!-- Working Hours -->
+              <div class="flex items-start gap-4">
+                <div class="p-3 bg-primary/10 border border-primary/20 text-primary rounded-lg shrink-0">
+                  <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                </div>
+                <div>
+                  <h3 class="font-heading font-black text-xs uppercase tracking-wider text-neutral-200">Working Hours</h3>
+                  <p class="text-xs text-neutral-400 mt-1 leading-normal">
+                    <strong>Monday - Saturday:</strong> 5:00 AM – 10:00 PM<br>
+                    <strong>Sunday:</strong> 6:00 AM – 12:00 PM
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Google Maps Iframe -->
+          <div class="mt-8 h-52 rounded-2xl overflow-hidden border border-neutral-900 shadow-md">
+            <iframe 
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3566.2736209536894!2d84.498877!3d26.800994!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3993d56b0fca3399%3A0xc3950efdf788220f!2sAditya%20Vision%20Bettiah!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin" 
+              width="100%" 
+              height="100%" 
+              style="border:0;" 
+              allowfullscreen="" 
+              loading="lazy" 
+              referrerpolicy="no-referrer-when-downgrade"
+              title="GYMPIRE FITNESS Map Location">
+            </iframe>
+          </div>
+        </div>
+
+        <!-- Inquiry Form Right -->
+        <div id="inquiry" class="reveal-right lg:col-span-7 bg-[#090909d9] border border-neutral-900 rounded-2xl p-8 shadow-2xl relative flex flex-col justify-center">
+          <div class="absolute inset-x-0 top-0 h-[2px] bg-gradient-to-r from-transparent via-primary/30 to-transparent"></div>
+          
+          <h3 class="font-heading text-2xl font-black uppercase tracking-wide text-neutral-100 mb-2">Start Your Fitness Journey</h3>
+          <p class="text-xs text-neutral-400 mb-6">Fill out this quick questionnaire. Reserving a free session or requesting discount rates.</p>
+
+          <form id="inquiry-form" class="space-y-5">
+            <!-- Full Name -->
+            <div class="flex flex-col">
+              <label for="inquiry-name" class="font-heading text-[10px] font-black uppercase tracking-widest text-neutral-400 mb-2">Full Name *</label>
+              <input 
+                type="text" 
+                id="inquiry-name" 
+                placeholder="Enter your name" 
+                required
+                class="bg-neutral-950 border border-neutral-800 focus:border-primary focus:outline-none rounded px-4 py-3 text-xs text-white transition-colors">
+            </div>
+
+            <!-- Phone & Email -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+              <div class="flex flex-col">
+                <label for="inquiry-phone" class="font-heading text-[10px] font-black uppercase tracking-widest text-neutral-400 mb-2">Phone Number *</label>
+                <input 
+                  type="tel" 
+                  id="inquiry-phone" 
+                  placeholder="Enter 10-digit mobile number" 
+                  required
+                  pattern="[0-9]{10}"
+                  class="bg-neutral-950 border border-neutral-800 focus:border-primary focus:outline-none rounded px-4 py-3 text-xs text-white transition-colors">
+              </div>
+
+              <div class="flex flex-col">
+                <label for="inquiry-email" class="font-heading text-[10px] font-black uppercase tracking-widest text-neutral-400 mb-2">Email Address (Optional)</label>
+                <input 
+                  type="email" 
+                  id="inquiry-email" 
+                  placeholder="Enter your email" 
+                  class="bg-neutral-950 border border-neutral-800 focus:border-primary focus:outline-none rounded px-4 py-3 text-xs text-white transition-colors">
+              </div>
+            </div>
+
+            <!-- Fitness Goal -->
+            <div class="flex flex-col">
+              <label for="inquiry-goal" class="font-heading text-[10px] font-black uppercase tracking-widest text-neutral-400 mb-2">Your Fitness Goal *</label>
+              <select 
+                id="inquiry-goal" 
+                required
+                class="bg-neutral-950 border border-neutral-800 focus:border-primary focus:outline-none rounded px-4 py-3 text-xs text-neutral-400 transition-colors">
+                <option value="" disabled selected>Select primary focus</option>
+                <option value="Fat Loss">Fat Loss / Body Recomposition</option>
+                <option value="Weight Gain">Weight Gain / Bulk</option>
+                <option value="Muscle Building">Muscle Building / Hypertrophy</option>
+                <option value="CrossFit">CrossFit Strength Conditioning</option>
+                <option value="Consultation">Book Free Consultation Trial</option>
+              </select>
+            </div>
+
+            <!-- Preferred Plan -->
+            <div class="flex flex-col">
+              <label for="inquiry-plan" class="font-heading text-[10px] font-black uppercase tracking-widest text-neutral-400 mb-2">Preferred Plan *</label>
+              <select 
+                id="inquiry-plan" 
+                required
+                class="bg-neutral-950 border border-neutral-800 focus:border-primary focus:outline-none rounded px-4 py-3 text-xs text-neutral-400 transition-colors">
+                <option value="" disabled selected>Select a duration</option>
+                <option value="Monthly">Monthly Membership (₹1,200)</option>
+                <option value="Quarterly">Quarterly Membership (₹3,200)</option>
+                <option value="Half-Yearly">Half-Yearly Membership (₹5,500)</option>
+                <option value="Annual">Annual Membership (₹9,999)</option>
+              </select>
+            </div>
+
+            <!-- Message -->
+            <div class="flex flex-col">
+              <label for="inquiry-message" class="font-heading text-[10px] font-black uppercase tracking-widest text-neutral-400 mb-2">Additional Message</label>
+              <textarea 
+                id="inquiry-message" 
+                rows="4"
+                placeholder="Mention any physical restrictions or key details here..." 
+                class="bg-neutral-950 border border-neutral-800 focus:border-primary focus:outline-none rounded px-4 py-3 text-xs text-white transition-colors resize-none"></textarea>
+            </div>
+
+            <!-- Submit buttons -->
+            <div class="flex flex-col sm:flex-row gap-3 pt-3">
+              <button 
+                type="submit" 
+                class="flex-1 py-4 bg-secondary hover:bg-secondary-hover text-white font-heading font-black text-xs uppercase tracking-widest rounded-md shadow-lg shadow-secondary/20 transition-all">
+                Submit Inquiry Form &rarr;
+              </button>
+              <button 
+                type="button" 
+                onclick="sendWhatsAppDirect()" 
+                class="py-4 px-6 bg-[#25D366] hover:bg-[#1ebd5a] text-white font-heading font-black text-xs uppercase tracking-widest rounded-md flex items-center justify-center gap-2 transition-all">
+                <svg class="h-4.5 w-4.5" fill="currentColor" viewBox="0 0 24 24">
+                  <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L0 24l6.335-1.662c1.746.953 3.71 1.458 5.704 1.46h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+                </svg>
+                WhatsApp Inquiry
+              </button>
+            </div>
+
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 13. Footer -->
+  <footer class="bg-[#020202] border-t border-neutral-900 pt-16 pb-8 relative z-10">
+    <div class="container mx-auto px-4 lg:px-8">
+      
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-16">
+        
+        <!-- Column 1: Logo & About -->
+        <div class="flex flex-col gap-4">
+          <a href="#hero" class="flex items-center gap-3">
+            <img src="assets/logo.png" alt="GYMPIRE FITNESS logo" class="h-10 w-10 object-contain rounded-full border border-primary/30 animate-pulse">
+            <span class="font-heading text-lg font-black tracking-wider uppercase">
+              Gympire<span class="text-primary"> Fitness</span>
+            </span>
+          </a>
+          <p class="text-xs text-neutral-500 leading-relaxed mt-2">
+            The prime fitness destination in Bettiah, Bihar. Cultivating physical health, confidence, and transformations with certified expertise.
+          </p>
+          <div class="flex gap-4 mt-4">
+            <!-- Social Link Instagram -->
+            <a href="https://www.instagram.com/gympire.fitness_bth/" target="_blank" rel="noopener noreferrer" class="text-neutral-500 hover:text-primary transition-colors" aria-label="Gympire Fitness on Instagram">
+              <svg class="h-5 w-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.051C.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Column 2: Quick Links -->
+        <div>
+          <h4 class="font-heading font-black text-xs uppercase tracking-widest text-white mb-6">Navigation</h4>
+          <ul class="space-y-3 text-xs text-neutral-400">
+            <li><a href="#hero" class="hover:text-primary transition-colors">Home</a></li>
+            <li><a href="#about" class="hover:text-primary transition-colors">About Us</a></li>
+            <li><a href="#facilities" class="hover:text-primary transition-colors">Facilities</a></li>
+            <li><a href="#programs" class="hover:text-primary transition-colors">Programs</a></li>
+            <li><a href="#trainers" class="hover:text-primary transition-colors">Trainers</a></li>
+            <li><a href="#gallery" class="hover:text-primary transition-colors">Gallery</a></li>
+            <li><a href="#pricing" class="hover:text-primary transition-colors">Membership Plans</a></li>
+          </ul>
+        </div>
+
+        <!-- Column 3: Services -->
+        <div>
+          <h4 class="font-heading font-black text-xs uppercase tracking-widest text-white mb-6">Our Services</h4>
+          <ul class="space-y-3 text-xs text-neutral-400">
+            <li><a href="#programs" class="hover:text-primary transition-colors">Personal Training</a></li>
+            <li><a href="#programs" class="hover:text-primary transition-colors">Weight Training</a></li>
+            <li><a href="#programs" class="hover:text-primary transition-colors">CrossFit Conditioning</a></li>
+            <li><a href="#programs" class="hover:text-primary transition-colors">Fat Loss Programs</a></li>
+            <li><a href="#programs" class="hover:text-primary transition-colors">Muscle Building</a></li>
+            <li><a href="#programs" class="hover:text-primary transition-colors">Adult Sports Conditioning</a></li>
+          </ul>
+        </div>
+
+        <!-- Column 4: Contact Info -->
+        <div>
+          <h4 class="font-heading font-black text-xs uppercase tracking-widest text-white mb-6">Contact Info</h4>
+          <ul class="space-y-3 text-xs text-neutral-400 leading-relaxed">
+            <li class="flex items-start gap-2">
+              <span class="text-primary mt-0.5">&bull;</span>
+              3rd Floor, Supriya Road, Above Aditya Vision, Kamalnath Nagar, Bettiah, Bihar 845438
+            </li>
+            <li><strong>Phone:</strong> <a href="tel:+919123456789" class="hover:text-primary transition-colors">+91 91234 56789</a></li>
+            <li><strong>Instagram:</strong> <a href="https://www.instagram.com/gympire.fitness_bth/" target="_blank" rel="noopener noreferrer" class="hover:text-primary transition-colors">@gympire.fitness_bth</a></li>
+          </ul>
+        </div>
+
+      </div>
+
+      <!-- Copyright -->
+      <div class="border-t border-neutral-900 pt-8 mt-8 flex flex-col sm:flex-row justify-between items-center text-[9px] text-neutral-500 font-bold tracking-widest uppercase">
+        <p>&copy; 2026 GYMPIRE FITNESS. All Rights Reserved.</p>
+        <p class="mt-2 sm:mt-0">Design & Code by <span class="text-neutral-300">Antigravity AI</span></p>
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- Extra Floating Elements -->
+
+  <!-- Floating Call Now Button (Mobile Only, Bottom Left) -->
+  <a 
+    href="tel:+919123456789" 
+    class="fixed bottom-6 left-6 z-40 bg-secondary hover:bg-secondary-hover text-white p-4 rounded-full shadow-2xl flex items-center justify-center border border-white/10 md:hidden transition-transform hover:scale-105"
+    title="Call Gympire Fitness"
+    aria-label="Call Gympire Fitness">
+    <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.94.725l.548 2.2a1 1 0 01-.321.988l-1.305.98a10.582 10.582 0 004.872 4.872l.98-1.305a1 1 0 01.988-.321l2.2.548a1 1 0 01.725.94V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
+    </svg>
+  </a>
+
+  <!-- Floating WhatsApp Button (Bottom Right) -->
+  <a 
+    href="https://wa.me/919123456789?text=Hello%20Gympire%20Fitness%2C%20I%20am%20interested%20in%20visiting%20the%20gym.%20Please%20guide%20me%20for%20a%20free%20consultation." 
+    target="_blank" 
+    rel="noopener noreferrer" 
+    class="fixed bottom-6 right-6 z-40 bg-[#25D366] text-white p-4 rounded-full shadow-2xl flex items-center justify-center border border-white/10 whatsapp-pulse transition-transform hover:scale-105"
+    title="Chat with us on WhatsApp"
+    aria-label="Chat with us on WhatsApp">
+    <svg class="h-6 w-6" fill="currentColor" viewBox="0 0 24 24">
+      <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L0 24l6.335-1.662c1.746.953 3.71 1.458 5.704 1.46h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+    </svg>
+  </a>
+
+  <!-- Floating Back to Top Button -->
+  <button 
+    id="back-to-top" 
+    class="bg-neutral-900 border border-white/10 text-primary p-3.5 rounded-full shadow-2xl flex items-center justify-center hover:bg-neutral-800 transition-all focus:outline-none"
+    title="Back to Top"
+    aria-label="Back to Top">
+    <svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 10l7-7m0 0l7 7m-7-7v18" />
+    </svg>
+  </button>
+
+  <!-- Lightbox Gallery Modal (Hidden by default) -->
+  <div id="gallery-lightbox" class="fixed inset-0 z-50 bg-black/95 flex flex-col justify-between items-center py-6 px-4 opacity-0 pointer-events-none transition-all duration-300">
+    <!-- Close button -->
+    <button onclick="closeLightbox()" class="absolute top-4 right-4 text-white hover:text-primary text-3xl font-bold focus:outline-none" aria-label="Close Lightbox">&times;</button>
+    
+    <!-- Next & Prev Buttons -->
+    <button onclick="changeLightboxImage(-1)" class="absolute left-4 top-1/2 transform -translate-y-1/2 text-white hover:text-primary text-3xl font-black focus:outline-none" aria-label="Previous Image">&larr;</button>
+    <button onclick="changeLightboxImage(1)" class="absolute right-4 top-1/2 transform -translate-y-1/2 text-white hover:text-primary text-3xl font-black focus:outline-none" aria-label="Next Image">&rarr;</button>
+
+    <div></div> <!-- Spacer -->
+
+    <!-- Lightbox Main Image -->
+    <div class="max-w-4xl max-h-[75vh] flex justify-center items-center overflow-hidden">
+      <img id="lightbox-img" src="" alt="" class="max-w-full max-h-full object-contain transition-transform duration-300">
+    </div>
+
+    <!-- Lightbox Caption & Info -->
+    <div class="text-center">
+      <p id="lightbox-caption" class="font-heading font-black text-sm uppercase tracking-widest text-primary glow-text-gold"></p>
+      <p id="lightbox-index" class="text-[10px] text-neutral-500 mt-1 uppercase font-bold tracking-wider"></p>
+    </div>
+  </div>
+
+  <!-- Video Player Modal (Hidden by default) -->
+  <div id="video-player-modal" class="fixed inset-0 z-50 bg-black/95 flex justify-center items-center py-6 px-4 opacity-0 pointer-events-none transition-all duration-300">
+    <!-- Close button -->
+    <button onclick="closeVideoPlayer()" class="absolute top-4 right-4 text-white hover:text-primary text-4xl font-bold focus:outline-none" aria-label="Close Video Player">&times;</button>
+    
+    <!-- Video Player Box -->
+    <div class="w-full max-w-4xl aspect-video rounded-2xl overflow-hidden border border-neutral-800 shadow-2xl bg-[#030303] flex items-center justify-center">
+      <div id="video-iframe-container" class="w-full h-full"></div>
+    </div>
+  </div>
+
+  <!-- Inquiry Success Toast Notification (Hidden by default) -->
+  <div id="success-toast" class="fixed bottom-6 left-1/2 transform -translate-x-1/2 z-50 bg-[#0c0c0cd9] border border-primary/40 px-6 py-4 rounded-xl shadow-2xl flex items-center gap-4 transition-all duration-500 translate-y-20 opacity-0 pointer-events-none max-w-sm sm:max-w-md backdrop-blur-xl">
+    <div class="h-10 w-10 bg-primary/10 border border-primary/20 text-primary flex items-center justify-center rounded-full shrink-0">
+      <svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7" /></svg>
+    </div>
+    <div class="flex-1">
+      <h4 class="font-heading font-black text-xs uppercase tracking-wider text-neutral-100">Inquiry Submitted</h4>
+      <p class="toast-message text-[10px] text-neutral-400 mt-1 leading-normal">Your submission has been successfully processed.</p>
+    </div>
+    <button class="toast-close text-neutral-500 hover:text-white font-bold text-xs shrink-0 self-start mt-0.5" aria-label="Close Notification">
+      <svg class="h-4.5 w-4.5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" /></svg>
+    </button>
+  </div>
+
+  <!-- Interactivity Script -->
+  <script src="script.js"></script>
+</body>
+</html>
